@@ -9,7 +9,7 @@ Para o desenvolvimento do SisGP foi considerado o padrão arquitetural MVC (Mode
  
 No SisGP o controlador interpreta as entradas externas fornecidas pelo usuário e mapeia essas ações em comandos que são enviados para a camada Modelo ou para a camada de visualização. Uma vez que isso foi feito a modelo responde solicitações sobre seu estado e responde a instruções para mudar de estado. Por fim a camada de visualização apresenta informações aos usuários através de combinações visuais e textuais, na visão não é possível entender como é feita a geração
 
- 2. Metas e Restrições de Arquitetura
+**1. Metas e Restrições de Arquitetura**
 
 O SisGP tem por objetivo ser um sistema que possa permitir aos usuários criar projetos atividades assim como definir datas para tais ações. Por isso, o sistema deverá ser web garantindo que qualquer pessoa com acesso a internet possa utilizar o sistema. Além disso, a arquitetura do sistema deve ser implementada de modo a permitir que as informações possam ser consultadas seguindo um padrão de Restfull. 
 
