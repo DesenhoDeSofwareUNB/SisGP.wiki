@@ -7,7 +7,7 @@ O documento de arquitetura aborda o comportamento da arquitetura e como as decis
 
 Para o desenvolvimento do SisGP foi considerado o padrão arquitetural MVC (Model - View - Controller), que faz a separação da camada de dados, das regras de negócio. Possibilitando uma maior reaproveitamento de código, garantindo facilidade de Manutenção, clareza na divisão de tarefas, e sobre o aspecto da manutenção tem um código mais limpo
  
-No SisGP o controlador interpreta as entradas externas fornecidas pelo usuário e mapeia essas ações em comandos que são enviados para a camada Modelo ou para a camada de visualização. Uma vez que isso foi feito a modelo responde solicitações sobre seu estado e responde a instruções para mudar de estado. Por fim a camada de visualização apresenta informações aos usuários através de combinações visuais e textuais, na visão não é possível entender como é feita a geração
+No SisGP o controlador interpreta as entradas externas fornecidas pelo usuário e mapeia essas ações em comandos que são enviados para a camada Modelo ou para a camada de visualização. Uma vez que isso foi feito a modelo responde solicitações sobre seu estado e responde a instruções para mudar de estado. Por fim a camada de visualização apresenta informações aos usuários através de combinações visuais e textuais
 
 **2. Metas e Restrições de Arquitetura**
 
