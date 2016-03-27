@@ -76,7 +76,7 @@ Alunos da graduação do curso Engenharia de Software da disciplina desenho de s
 Alto
 
 
-###### 3.3.1 Professor
+###### 3.3.2 Professor
 
 **Representante**
 Milene Serrano
@@ -88,14 +88,14 @@ Auxiliar do projeto
 Professora da Universidade de Brasília da disciplina de desenho de software
 
 **Responsabilidades**
-- Dar suporte e conhecimento à equipe durante o decorrer do projeto
+Dar suporte e conhecimento à equipe durante o decorrer do projeto
 
 **Envolvimento**
 Alto
 
 
 
-###### 3.3.1 Monitor
+###### 3.3.31 Monitor
 
 **Representante**
 Phelipe Wener
@@ -107,7 +107,76 @@ Monitores da disciplina de desenho de software
 Aluno da graduação do curso Engenharia de Software
 
 **Responsabilidades**
-- Dar suporte à equipe durante o decorrer do projeto
+Dar suporte à equipe durante o decorrer do projeto
 
 **Envolvimento**
 Médio
+
+###### 3.4 Perfil dos Usuários
+
+####### 3.4.1 Gerentes
+
+**Representante**
+Gerente de projeto
+
+**Descrição**
+Qualquer pessoa que deseja gerenciar um projeto, pode criá-lo e administrá-lo.
+
+**Tipo**
+Experiente em gerenciar projetos
+
+**Responsabilidades**
+Criar o processo ou o projeto
+
+**Critérios de Sucesso**
+Para tal sucesso, deve-se controlar bem o processo, e cumprir ao máximo as datas
+
+**Envolvimento**
+Baixo, pois como os próprios integrantes do time são gerentes, podemos nos tratar como clientes
+
+**Produtos Liberados**
+O usuário não produz nenhum produto, apenas contribui com conteúdos para plataforma.
+
+**Comentários / Problemas**
+Um possível problema que o SGP pode apresentar acontece quando um usuário não administra bem as datas das atividades
+
+
+###### 3.5 Principais necessidades dos usuários
+| Necessidade| Prioridade| Preocupações| Solução Atual| Solução Atual|
+| ------------- |:-------------:|:-------------:|:-------------:| -----:|
+|Gerenciar todo o processo de um projeto | Visibilidade do processo| Minimizar custo, mantendo o prazo|Várias ferramentas espalhadas para ter controle do processo.|Juntar várias ferramentas em uma só, para otimizar e aglutinar a organização, gerência e acompanhamento do processo, e seus fluxos de entrada e saída de artefatos.|
+
+###### 3.6 Alternativas e Concorrências
+
+**3.8.1 Bizagi**
+Ferramente utilizada para criar um processo altamente adapado porém nada gerenciado ou acompanhado, se depender da equipe e não da ferramenta.
+
+**3.8.2 Trello**
+Ferramente utilizada para gerenciar atividades e micro-atividades porém sem visibilidade de um processo e nem visibilidade de conclusão.
+
+
+### 4. Visão Geral do Produto
+
+A proposta do SGP é a confecção de uma aplicação web que viabilizará a criação e gerenciamento de qualquer projeto por qualquer pessoa, até mesmo de cunho pessoal.
+
+
+### 5. Recursos do Produto
+| Recurso| Descrição|
+| ------------- | -----:|
+|Criação de Projetos ou processos| Permite um membro da aplicação já cadastrado, criar um projeto ou um processo, e com isso se tornará gerente destes.|
+|Criação de Atividades e sub-ativiades|Ao abrir o processo, o usuário poderá populá-lo com Atividades e Sub-Atividades da maneira que desejar.|
+|Permitir o upload de arquivos em atividades|Ao abrir uma atividade, o usuário poderá subir arquivos referentes àquela atividade.|
+|Delegação de integrantes de um projeto ou processo|O criador do projeto ou processo poderá selecionar os membros que poderão participar como colaboradores destes, fazendo-os também gerentes se desejar.|
+|Gerar cronograma do processo|Ao popular o processo com todas as suas atividades e respectivas datas, poderá gerar um cronograma automático com a descrição da atividade e suas datas |
+|Receber avisos sobre o projeto|Quando as datas se aproximam, o sistema mandará um e-mail de aviso aos participantes responsáveis.|
+
+
+### 6. Restrições
+
+A aplicação será desenvolvida para as plataformas web, com a geração automática para as plataformas móveis, portanto bastará possuir acesso à internet.
+O software será desenvolvido com linguagem Português Brasil, e inicialmente não há planejamento de se aplicar outras linguagens ao sistema.
+
+
+### 7. Intervalos de Qualidade
+
+A qualidade do produto se baseará em aplicação de métricas de software, e também em verificações e validações a cada iteração do projeto. As métricas que serão utilizadas serão mencionadas futuramente no projeto, mas é garantido um sistema íntegro e testado.
