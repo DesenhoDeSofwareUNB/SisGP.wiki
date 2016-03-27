@@ -31,11 +31,46 @@ Apesar de possuir várias soluções, aplicações para o controle de processos,
 **Nosso produto** Cria o processo com datas, deadlines, responsáveis, e mostra uma visão de completude do projeto.
 
 
-### 2. Descrições dos Envolvidos e dos Usuários
+### 3. Descrições dos Envolvidos e dos Usuários
 
-###### 2.2 Resumo dos Envolvidos
+###### 3.1 Resumo dos Envolvidos
 
 | Nome        | Descrição| Responsabilidade|
 | ------------- |:-------------:| -----:|
 | Professor      | Professora da Universidade de Brasília. | Responsável por transmitir conhecimentos e auxiliar no andamento do projeto. |
 | Alunos     | Alunos de graduação do curso de Engenharia de Software da Universidade de Brasília, cursando a disciplina de desenho de software|   Desenvolver todo o projeto, com base em conhecimentos adquiridos no curso e na disciplina.|
+| Monitores| São alunos monitores das disciplinas de desenho de software|Auxiliam as equipes a desenvolverem o projeto|
+
+
+###### 3.2 Resumo dos Usuários
+
+| Nome        | Descrição| Responsabilidade|
+| ------------- |:-------------:| -----:|
+| Gerentes| Principais usuários do sistema.|Administrar o sistema, criar atividades e cadastrar integrantes. |
+| Integrantes|Usuários mais afetados pelo sistema.|Concluir atividades, fechar atividades, upload de arquivos|
+
+###### 3.3 Perfil dos Envolvidos
+
+######## 3.3.1 Alunos
+
+
+**Representante**
+Rafael Akiyoshi Holsbach
+Marco Willian
+João Henrique
+Ana Larissa
+
+
+**Descrição**
+Desenvolvedores do do projeto
+
+**Tipo**
+Alunos da graduação do curso Engenharia de Software da disciplina desenho de software
+
+**Responsabilidades**
+-Desenvolver projeto
+-Gerenciar projeto
+-Desenvolver produto
+
+**Envolvimento**
+Alto
