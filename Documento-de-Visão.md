@@ -14,7 +14,7 @@ Apesar de possuir várias soluções, aplicações para o controle de processos,
 
 ###### 2.2 Descrição do Problema
 
-| *O problema de*| Desorganização processual|
+*O problema de*| Desorganização processual
 | *afeta*|O projeto todo |
 | *cujo impacto é*|Aumento do custo do projeto|
 |*uma boa solução seria* |Processos bem definidos, com cronogramas e deadlines bem estipuladas e de fácil acesso por todos da equipe.|
