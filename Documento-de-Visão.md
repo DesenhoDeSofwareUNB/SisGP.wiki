@@ -76,30 +76,38 @@ Alunos da graduação do curso Engenharia de Software da disciplina desenho de s
 Alto
 
 
-####### 3.3.1 Professor
+###### 3.3.1 Professor
 
 **Representante**
 Milene Serrano
+
 **Descrição**
 Auxiliar do projeto
+
 **Tipo**
 Professora da Universidade de Brasília da disciplina de desenho de software
+
 **Responsabilidades**
 - Dar suporte e conhecimento à equipe durante o decorrer do projeto
+
 **Envolvimento**
 Alto
 
 
 
-####### 3.3.1 Monitor
+###### 3.3.1 Monitor
 
 **Representante**
 Phelipe Wener
+
 **Descrição**
 Monitores da disciplina de desenho de software
+
 **Tipo**
 Aluno da graduação do curso Engenharia de Software
+
 **Responsabilidades**
 - Dar suporte à equipe durante o decorrer do projeto
+
 **Envolvimento**
 Médio
