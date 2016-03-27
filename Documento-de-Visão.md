@@ -14,7 +14,29 @@ Apesar de possuir várias soluções, aplicações para o controle de processos,
 
 ###### 2.2 Descrição do Problema
 
-|O problema de| Desorganização processual|
-| *afeta*|O projeto todo |
-| *cujo impacto é*|Aumento do custo do projeto|
-|*uma boa solução seria* |Processos bem definidos, com cronogramas e deadlines bem estipuladas e de fácil acesso por todos da equipe.|
+**O problema de** Desorganização processual
+**afeta** O projeto todo
+**cujo impacto é** Aumento do custo do projeto
+**uma boa solução seria** Processos bem definidos, com cronogramas e deadlines bem estipuladas e de fácil acesso por todos da equipe
+
+
+###### 2.2 Sentença de Posição do Produto
+
+
+**Para** Gerentes e integrantes de um projeto
+**Que** Desejam ter maior controle sobre todo o processo
+**O SGP** é uma aplicação web
+**Que** Controla um ou mais projetos, processos e atividades criadas pelo gerente.
+****Diferente de Bizagi, Trello
+**Nosso produto** Cria o processo com datas, deadlines, responsáveis, e mostra uma visão de completude do projeto.
+
+
+### 2. Descrições dos Envolvidos e dos Usuários
+
+###### 2.2 Resumo dos Envolvidos
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
