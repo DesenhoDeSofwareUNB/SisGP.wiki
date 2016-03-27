@@ -1,6 +1,6 @@
-## ## ## ## ## 1. Introdução
+### 1. Introdução
 
-### ### ### ### ### 1.1 Finalidade
+#### 1.1 Finalidade
 
 Este, apresentará as motivações que foram abordadas para que se possa desenvolver o projeto chamado de SGP, levando em considerações os problemas que o produto resolverá e quais suas necessidades e principais características.
 
