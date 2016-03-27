@@ -6,13 +6,13 @@ A Especificação Suplementar captura os requisitos de sistema que não são cap
 - Outros requisitos, como sistemas operacionais e ambientes, requisitos de compatibilidade e restrições de design.
 
 ## 1.1 Finalidade
-Especifique a finalidade desta Especificação Suplementar.            
+Esta especificação tem por finalidade introduzir os itens não detectados anteriormente pelas demais especificações da documentação do Sistema de Gerenciamento de Projetos.         
 
 ## 1.2 Escopo
 Uma breve descrição do escopo desta Especificação Suplementar; a que Projeto(s) ela está associada e tudo o mais que seja afetado ou influenciado por este documento.               
 
 ## 1.3 Definições, Acrônimos e Abreviações
-Esta subseção deve fornecer as definições de todos os termos, acrônimos e abreviações necessárias à adequada interpretação da Especificação Suplementar.  Essas informações podem ser fornecidas mediante referência ao Glossário do projeto.
+SGP - Sistema de Gerenciamento de Projetos.
 
 ## 1.4  Referências
 Esta subseção deve fornecer uma lista completa de todos os documentos mencionados em qualquer outra parte da Especificação Suplementar.  Cada documento deve ser identificado por título, número do relatório (se aplicável), data e organização de publicação.  Especifique as fontes a partir das quais as referências podem ser obtidas. Essas informações podem ser fornecidas por um anexo ou outro documento.
