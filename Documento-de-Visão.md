@@ -51,7 +51,7 @@ Apesar de possuir várias soluções, aplicações para o controle de processos,
 
 ###### 3.3 Perfil dos Envolvidos
 
-######## 3.3.1 Alunos
+####### 3.3.1 Alunos
 
 
 **Representante**
@@ -74,3 +74,32 @@ Alunos da graduação do curso Engenharia de Software da disciplina desenho de s
 
 **Envolvimento**
 Alto
+
+
+####### 3.3.1 Professor
+
+**Representante**
+Milene Serrano
+**Descrição**
+Auxiliar do projeto
+**Tipo**
+Professora da Universidade de Brasília da disciplina de desenho de software
+**Responsabilidades**
+- Dar suporte e conhecimento à equipe durante o decorrer do projeto
+**Envolvimento**
+Alto
+
+
+
+####### 3.3.1 Monitor
+
+**Representante**
+Phelipe Wener
+**Descrição**
+Monitores da disciplina de desenho de software
+**Tipo**
+Aluno da graduação do curso Engenharia de Software
+**Responsabilidades**
+- Dar suporte à equipe durante o decorrer do projeto
+**Envolvimento**
+Médio
