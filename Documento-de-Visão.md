@@ -35,8 +35,7 @@ Apesar de possuir várias soluções, aplicações para o controle de processos,
 
 ###### 2.2 Resumo dos Envolvidos
 
-| Tables        | Are           | Cool  |
+| Nome        | Descrição| Responsabilidade|
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Professor      | Professora da Universidade de Brasília. | Responsável por transmitir conhecimentos e auxiliar no andamento do projeto. |
+| Alunos     | Alunos de graduação do curso de Engenharia de Software da Universidade de Brasília, cursando a disciplina de desenho de software|   Desenvolver todo o projeto, com base em conhecimentos adquiridos no curso e na disciplina.|
