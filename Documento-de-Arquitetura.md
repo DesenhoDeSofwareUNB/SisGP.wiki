@@ -18,7 +18,17 @@ O SisGP tem por objetivo ser um sistema que possa permitir aos usuários criar p
 
 
 1. Visão Lógica
+Nessa seção, está descrito os elementos de design que são importantes para a arquitetura do sistema. Está descrito a organização do projeto em pacotes lógicos.
 
+	Como já dito anteriormente, a aplicação utiliza o padrão MVC(Model-View-Controller). Então, é possível organizar a aplicação em pacotes. A imagem abaixo, trás a arquitetura do sistema, as setas representam a comunicação entre os pacotes.
+
+Visão de Camadas:
+	O SisGP apresenta três camadas de aplicação que são desenvolvidas com essa arquitetura, são elas:
+
+	Camada de Apresentação: Camada onde encontramos todas representações visuais, onde o usuário atua diretamente.
+	Camada de Negócio: contém todas as regras de negócio do sistema.
+	Camada e Integração: Essa camada conterá as interações necessárias para integrar a camada de negocio com a camada de Apresentação.
+	Camada de Persistência: Essa camada conterá todas as interações necessárias para integrar o banco de dados com os objetos de negocio.
 
 
 
@@ -26,4 +36,3 @@ O SisGP tem por objetivo ser um sistema que possa permitir aos usuários criar p
 1. Visão de Implatação
 1. Visão de Implementação
 1. Visão de Dados 
-
