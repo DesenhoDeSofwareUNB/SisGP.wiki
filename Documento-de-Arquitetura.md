@@ -2,37 +2,42 @@
 O documento de arquitetura aborda o comportamento da arquitetura e como as decisões e regras de negócio impactam na arquitetura do sistema. Esse documento tem como finalidade trazer uma visão geral da arquitetura usada no sistema.
 
 
-**1. Representação da Arquitetura**
+###**1. Representação da Arquitetura**
 
 
 Para o desenvolvimento do SisGP foi considerado o padrão arquitetural MVC (Model - View - Controller), que faz a separação da camada de dados, das regras de negócio. Possibilitando uma maior reaproveitamento de código, garantindo facilidade de Manutenção, clareza na divisão de tarefas, e sobre o aspecto da manutenção tem um código mais limpo
  
 No SisGP o controlador interpreta as entradas externas fornecidas pelo usuário e mapeia essas ações em comandos que são enviados para a camada Modelo ou para a camada de visualização. Uma vez que isso foi feito a modelo responde solicitações sobre seu estado e responde a instruções para mudar de estado. Por fim a camada de visualização apresenta informações aos usuários através de combinações visuais e textuais
 
-**2. Metas e Restrições de Arquitetura**
+###**2. Metas e Restrições de Arquitetura**
 
 O SisGP tem por objetivo ser um sistema que possa permitir aos usuários criar projetos atividades assim como definir datas para tais ações. Por isso, o sistema deverá ser web garantindo que qualquer pessoa com acesso a internet possa utilizar o sistema. Além disso, a arquitetura do sistema deve ser implementada de modo a permitir que as informações possam ser consultadas seguindo um padrão de Restfull. 
 
-3. Visão de Caso de Uso
+###**3. Visão de Caso de Uso**
 
 
 
-1. Visão Lógica
+###**4. Visão Lógica**
+
 Nessa seção, está descrito os elementos de design que são importantes para a arquitetura do sistema. Está descrito a organização do projeto em pacotes lógicos.
 
-	Como já dito anteriormente, a aplicação utiliza o padrão MVC(Model-View-Controller). Então, é possível organizar a aplicação em pacotes. A imagem abaixo, trás a arquitetura do sistema, as setas representam a comunicação entre os pacotes.
+Como já dito anteriormente, a aplicação utiliza o padrão MVC(Model-View-Controller). Então, é possível organizar a aplicação em pacotes. A imagem abaixo, trás a arquitetura do sistema, as setas representam a comunicação entre os pacotes.
 
-Visão de Camadas:
-	O SisGP apresenta três camadas de aplicação que são desenvolvidas com essa arquitetura, são elas:
+**Visão de Camadas:**
 
-	Camada de Apresentação: Camada onde encontramos todas representações visuais, onde o usuário atua diretamente.
-	Camada de Negócio: contém todas as regras de negócio do sistema.
-	Camada e Integração: Essa camada conterá as interações necessárias para integrar a camada de negocio com a camada de Apresentação.
-	Camada de Persistência: Essa camada conterá todas as interações necessárias para integrar o banco de dados com os objetos de negocio.
+O SisGP apresenta três camadas de aplicação que são desenvolvidas com essa arquitetura, são elas:
+
+**Camada de Apresentação:** Camada onde encontramos todas representações visuais, onde o usuário atua diretamente.
+
+**Camada de Negócio:** contém todas as regras de negócio do sistema.
+
+**Camada e Integração:** Essa camada conterá as interações necessárias para integrar a camada de negocio com a camada de Apresentação.
+
+**Camada de Persistência:** Essa camada conterá todas as interações necessárias para integrar o banco de dados com os objetos de negocio.
 
 
 
-1. Visão de Processos
-1. Visão de Implatação
-1. Visão de Implementação
-1. Visão de Dados 
+###5. Visão de Processos
+###6. Visão de Implatação
+###7. Visão de Implementação
+###8. Visão de Dados 
