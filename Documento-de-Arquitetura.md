@@ -23,7 +23,7 @@ Nessa seção, está descrito os elementos de design que são importantes para a
 
 Como já dito anteriormente, a aplicação utiliza o padrão MVC(Model-View-Controller). Então, é possível organizar a aplicação em pacotes. A imagem abaixo, trás a arquitetura do sistema, as setas representam a comunicação entre os pacotes.
 
-**Visão de Camadas:**
+####**Visão de Camadas:**
 
 O SisGP apresenta três camadas de aplicação que são desenvolvidas com essa arquitetura, são elas:
 
@@ -35,7 +35,7 @@ O SisGP apresenta três camadas de aplicação que são desenvolvidas com essa a
 
 **Camada de Persistência:** Essa camada conterá todas as interações necessárias para integrar o banco de dados com os objetos de negocio.
 
-**Tecnologias adotadas**
+####**Tecnologias adotadas**
 
 **Camada de Apresentação:** Contém arquivos com extensão html.erb, para aplicação web,e a versão mobile contará com arquivos .html, Ionic, Bootstrap
 
@@ -46,8 +46,13 @@ O SisGP apresenta três camadas de aplicação que são desenvolvidas com essa a
 **Camada de Persistência:** Essa camada usará a tecnologia de mapeamento model para  estrutura de dados, que o Rails oferece, juntamente com seu executor de tarefas Rake.
 
 
-
 ###5. Visão de Processos
+[Diagrama de atividade]
+
 ###6. Visão de Implatação
+
+O SisGP é uma aplicações web, portanto necessita estar posicionado em um servidor que possa responder as requisições de outras máquinas no acesso ao software. Portanto obedecerá a regra cliente/servidor, além disso o servidor participa estabelecendo a comunicação com uma base de dados. Essa comunicação é feita através da linguagem SQL, que já é um padrão de uso da equipe durante desenvolvimentos e o padrão escolhido na definição arquitetural.
+
+
 ###7. Visão de Implementação
 ###8. Visão de Dados 
