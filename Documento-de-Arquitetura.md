@@ -38,8 +38,11 @@ O SisGP apresenta três camadas de aplicação que são desenvolvidas com essa a
 **Tecnologias adotadas**
 
 **Camada de Apresentação:** Contém arquivos com extensão html.erb, para aplicação web,e a versão mobile contará com arquivos .html, Ionic, Bootstrap
+
 **Camada de Negócios:** Nessa camada as regras de negocio, serão encontradas nas controllers que são implementadas no rails
+
 **Camadas de Integração:** Restfull…..
+
 **Camada de Persistência:** Essa camada usará a tecnologia de mapeamento model para  estrutura de dados, que o Rails oferece, juntamente com seu executor de tarefas Rake.
 
 
