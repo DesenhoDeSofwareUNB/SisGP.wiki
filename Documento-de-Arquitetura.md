@@ -56,7 +56,7 @@ O SisGP é uma aplicações web, portanto necessita estar posicionado em um serv
 
 ###7. Visão de Implementação
 
-![](http://imgur.com/HfnFzef)
-
+![http://imgur.com/HfnFzef]()
+[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
 
 ###8. Visão de Dados 
