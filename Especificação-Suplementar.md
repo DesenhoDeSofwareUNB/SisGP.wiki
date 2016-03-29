@@ -1,61 +1,38 @@
 # 1.Introdução
 
-A Especificação Suplementar captura os requisitos de sistema que não são capturados imediatamente nos casos de uso do modelo de casos de uso. Entre os requisitos estão incluídos:
-- Requisitos legais e reguladores, incluindo padrões de aplicativo. 
-- Atributos de qualidade do sistema a ser criado, incluindo requisitos de usabilidade, confiabilidade, desempenho e suportabilidade.
-- Outros requisitos, como sistemas operacionais e ambientes, requisitos de compatibilidade e restrições de design.
-
 ## 1.1 Finalidade
-Esta especificação tem por finalidade introduzir os itens não detectados anteriormente pelas demais especificações da documentação do Sistema de Gerenciamento de Projetos.         
+Esta especificação tem por finalidade introduzir os requisitos não funcionais do Sistema de Gerenciamento de Projetos.         
 
 ## 1.2 Escopo
-Uma breve descrição do escopo desta Especificação Suplementar; a que Projeto(s) ela está associada e tudo o mais que seja afetado ou influenciado por este documento.               
+Nesta especificação haverá os requisitos não funcionais do SisGP.    
 
 ## 1.3 Definições, Acrônimos e Abreviações
-SGP - Sistema de Gerenciamento de Projetos.
+SisGP - Sistema de Gerenciamento de Projetos.
 
 ## 1.4  Referências
-Esta subseção deve fornecer uma lista completa de todos os documentos mencionados em qualquer outra parte da Especificação Suplementar.  Cada documento deve ser identificado por título, número do relatório (se aplicável), data e organização de publicação.  Especifique as fontes a partir das quais as referências podem ser obtidas. Essas informações podem ser fornecidas por um anexo ou outro documento.
+Projeto proposto pela disciplina Requisitos de Software da Universidade de Brasília. 
 
 ## 1.5  Visão Geral
 Esta subseção deve descrever o que o restante da Especificação Suplementar contém e deve explicar como o documento está organizado.
 
 # 2. Funcionalidade
-Esta seção descreve os requisitos funcionais do sistema que são expressos no estilo de linguagem natural. Para muitos aplicativos, isso poderá constituir o volume do Pacote SRS e deve-se refletir muito para organizar esta seção. Normalmente, ela é organizada por recurso, mas métodos de organização alternativos como, por exemplo, organização por usuário ou organização por subsistema, também podem ser apropriados.  Entre os requisitos funcionais podem estar incluídos conjuntos de recursos, capacidades e segurança.
-
-Quando as ferramentas de desenvolvimento de aplicativos, como ferramentas de requisitos, ferramentas de modelagem, entre outras, forem utilizadas para capturar a funcionalidade, esta seção fará referência à disponibilidade desses dados, indicando o local e o nome da ferramenta usada para capturar os dados.
+Aqui serão apresentados os requisitos responsáveis por apresentar as características do sistema, bem como os recursos necessários ao desenvolvimento do mesmo .O Sistema de Gerenciamente de Processos - SisGP deverá ser capaz de oferecer um ambiente interativo capaz de criar, gerenciar e manter portfólios de projetos, com seus respectivos processos e suas atividades, referentes a cada processo.
 
 ## 2.1 Requisito Funcional Um
 A descrição do requisito deve ser feita aqui.
 
 # 3. Usabilidade
-Esta seção deve incluir todos os requisitos que afetam a usabilidade. Estes são alguns exemplos:
- - especifique o tempo de treinamento necessário para que usuários normais e usuários com conhecimentos avançados se tornem produtivos em operações específicas.
- - especifique períodos de tempo mensuráveis para tarefas típicas ou
- - especifique requisitos que estejam em conformidade com os padrões comuns de usabilidade como, por exemplo, os padrões CUA da IBM ou os padrões GUI da Microsoft
+O usuário deverá ser capaz de criar e gerenciar portfólios de projetos, juntamente com seus processos, atividades e sub-atividades.
 
 ## 3.1 Requisito de Usabilidade Um
 A descrição do requisito.
 
 # 4. Confiabilidade
-Os requisitos de confiabilidade do sistema devem ser especificados aqui. Abaixo, algumas sugestões:
- - Disponibilidade - especifique a porcentagem de tempo disponível ( xx.xx%), as horas de uso, o acesso à manutenção, as operações de modo degradado etc.
- - Tempo Médio entre Falhas (MTBF) - normalmente especificado em horas, mas também poderá ser especificado em termos de dias, meses ou anos.
- - Tempo Médio para Reparo (MTTR) - quanto tempo o sistema poderá ficar sem funcionar após uma falha?
- -  Exatidão - especifique a precisão (resolução) e exatidão (através de algum padrão conhecido) necessárias na saída dos sistemas.
- -  Taxa máxima de erros ou defeitos - geralmente expressa em termos de erros/KLOC (thousands of lines of code, milhares de linhas de código) ou de erros/ponto de função.
-- Taxa de erros ou defeitos - categorizados em termos de erros pouco importantes, importantes e críticos: o(s) requisito(s) devem definir o que se entende por um erro "crítico" (ex: perda total de dados ou total incapacidade de usar determinadas partes da funcionalidade do sistema).
 
 ## 4.1 Requisito de Confiabilidade Um
 A descrição do requisito deve ser feita aqui.
 
 # 5. Desempenho
-As características de desempenho do sistema devem ser descritas nesta seção. Inclua tempos de resposta específicos. Quando aplicável, faça referência, por nome, aos Casos de Uso relacionados.
- - Tempo de resposta de uma transação (médio, máximo)
- - Taxa de transferência (ex: transações por segundo)
- - Capacidade (ex: o número de clientes ou de transações que podem ser acomodados pelo sistema)
- - Modos de degradação (o modo aceitável de operação quando o sistema tiver sido degradado de alguma maneira)
- - Utilização de recursos: memória, disco, comunicações etc.
 
 ## 5.1 Requisito de Desempenho Um
 A descrição do requisito deve ser feita aqui.
