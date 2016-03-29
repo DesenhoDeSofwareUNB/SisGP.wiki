@@ -40,8 +40,8 @@ A descrição do requisito deve ser feita aqui.
 # 6. Suportabilidade
 Esta seção indica todos os requisitos que aprimorarão a suportabilidade ou manutenibilidade do sistema que está sendo criado, incluindo padrões de codificação, convenções de nomeação, bibliotecas de classes, acesso à manutenção e utilitários de manutenção.
 
-## 6.1 Requisito de Suportabilidade Um
-A descrição do requisito deve ser feita aqui.
+## 6.1 Linguagem de Programação Ruby
+O sistema deve ser desenvolvido em linguagem de programação Ruby.
 
 # 7. Restrições de Design
 Esta seção deve indicar todas as restrições de design referentes ao sistema que está sendo criado. As restrições de design representam decisões de design que foram impostas e devem ser obedecidas.  Entre os exemplos desse tipo de restrição estão linguagens de software, requisitos de processo de software, uso prescrito de ferramentas de desenvolvimento, restrições de design e de arquitetura, componentes comprados, bibliotecas de classes etc.
