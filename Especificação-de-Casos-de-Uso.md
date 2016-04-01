@@ -110,7 +110,9 @@ confirmar ou negar;
 ####2.2.2.4  Excluir Processo
 
 1- No passo 1 do fluxo básico, o administrador selecione a opção excluir processo.
+
 2 - Estende o caso de uso ‘Visualizar Processo’;
+
 3 - O administrador seleciona o processo que deseja excluir;
 
 5 - O sistema exibe uma mensagem perguntando se o usuário tem certeza do que está fazendo com opções de confirmar ou negar.
