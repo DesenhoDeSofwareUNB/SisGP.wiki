@@ -22,20 +22,20 @@ Aqui serão apresentados os requisitos responsáveis por apresentar as caracter�
 A descrição do requisito deve ser feita aqui.
 
 # 3. Usabilidade
-O usuário deverá ser capaz de criar e gerenciar portfólios de projetos, juntamente com seus processos, atividades e sub-atividades.
 
-## 3.1 Requisito de Usabilidade Um
-A descrição do requisito.
+
+## 3.1 Facilidade de Uso
+O usuário deverá ser capaz de criar e gerenciar portfólios de projetos, juntamente com seus processos, atividades e sub-atividades sem a necessidade de consultar a documentação.
 
 # 4. Confiabilidade
 
-## 4.1 Requisito de Confiabilidade Um
-A descrição do requisito deve ser feita aqui.
+## 4.1 Disponibilidade
+O sistema estará disponível 24 horas por dia, 7 dias por semana.
 
 # 5. Desempenho
 
-## 5.1 Requisito de Desempenho Um
-A descrição do requisito deve ser feita aqui.
+## 5.1 Tempo Mínimo de Resposta
+O tempo de resposta do sistema deve ser o mínimo possível.
 
 # 6. Suportabilidade
 Esta seção indica todos os requisitos que aprimorarão a suportabilidade ou manutenibilidade do sistema que está sendo criado, incluindo padrões de codificação, convenções de nomeação, bibliotecas de classes, acesso à manutenção e utilitários de manutenção.
