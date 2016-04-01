@@ -5,35 +5,36 @@
 
 
 ##1.2. Fluxo de Eventos
-1.2.1 Fluxo Básico
+###1.2.1 Fluxo Básico
 
 
-1.2.2 Fluxos Alternativos
+###1.2.2 Fluxos Alternativos
 
-1.2.2.1 < Primeiro Fluxo Alternativo >
+####1.2.2.1 < Primeiro Fluxo Alternativo >
 
-1.2.2.1.1 < Um Subfluxo Alternativo >
+#####1.2.2.1.1 < Um Subfluxo Alternativo >
 
 
-1.2.2.2 < Segundo Fluxo Alternativo >
+
+####1.2.2.2 < Segundo Fluxo Alternativo >
 
 
 ##1.3. Requisitos Especiais
 
-1.3.1 < Primeiro Requisito Especial >
+###1.3.1 < Primeiro Requisito Especial >
  
 ##1.4. Condições Prévias
 
-1.4.1 < Condição Prévia Um >
+###1.4.1 < Condição Prévia Um >
 
 ##1.5. Condições Posteriores
 
-1.5.1 < Condição Posterior Um >
+###1.5.1 < Condição Posterior Um >
  
 
 ##1.6. Pontos de Extensão
 
-1.6.1 <Nome do Ponto de Extensão>
+###1.6.1 <Nome do Ponto de Extensão>
 
 
 #2. Nome do Caso de Uso
@@ -44,6 +45,7 @@
 2.2.1 Fluxo Básico
 
 2.2.2  Fluxos Alternativos
+
 2.2.2.1 < Primeiro Fluxo Alternativo >
 
 2.2.2.2 < Um Subfluxo Alternativo >
