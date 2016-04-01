@@ -3,21 +3,42 @@
 
 ##1.1 Breve Descrição
 
+Este caso de uso permite ao administrador manter projetos dentro da aplicação, podendo criar, editar, visualizar e excluir um projeto.
 
 ##1.2. Fluxo de Eventos
 ###1.2.1 Fluxo Básico
 
+1 - O administrador seleciona a opção de criar projeto; 
+
+2 - O administrador preenche os campos necessários para o cadastro; 
+
+3 - O administrador submete o projeto;
+
+4 - O sistema exibe uma mensagem de confirmação;
+
+5 - O caso de uso é encerrado.
 
 ###1.2.2 Fluxos Alternativos
 
-####1.2.2.1 < Primeiro Fluxo Alternativo >
+####1.2.2.1 Editar Projeto
 
-#####1.2.2.1.1 < Um Subfluxo Alternativo >
+1 - O administrador seleciona um projeto e escolhe a opção editar projeto.
+2 - Estende o caso de uso ‘Visualizar Projeto’;
+3 - O sistema exibe as opções de edição que o processo possui;
+4 - O administrador seleciona a opção de ‘adição de atividade’;
+5 - O sistema apresenta um formulário com informações a serem preenchidas para adição de uma nova atividade;
+6 - O administrador preenche todas as informações necessárias e submete o formulário;
+7 - O sistema informa que a edição foi realizada com sucesso;
+8 - O caso de uso é encerrado. 
 
+####1.2.2.2 Deletar Projeto
 
-
-####1.2.2.2 < Segundo Fluxo Alternativo >
-
+1 - No passo 5 do Fluxo Alterntivo 1 (FA1), o administrador seleciona a opção de deleção de atividades;
+2 - O sistema exibe as atividades que podem ser excluídas;
+3 - O administrador informa a atividade que deseja excluir;
+4 - O sistema exibe uma mensagem perguntando se o usuário têm certeza do que esta fazendo com opções de confirmar ou negar;
+5 - O administrador confirma a exclusão da atividade;
+6 - O caso de uso é encerrado.
 
 ##1.3. Requisitos Especiais
 
@@ -37,50 +58,49 @@
 ###1.6.1 <Nome do Ponto de Extensão>
 
 
-#2. Manter Processo
-
+#2. Manter Atividade
 ##2.1 Breve Descrição
 
-Este caso de uso permite ao administrador manter processos dentro da aplicação, podendo criar, editar, visualizar e excluir um processo.
+Este caso de uso permite ao administrador manter atividades dentro da aplicação, podendo criar, editar, visualizar e excluir uma atividade.
 
 ##2.2 Fluxo de Eventos
 ###2.2.1 Fluxo Básico
 
-1 - O administrador seleciona a opção de criar processo; 
+1 - O administrador seleciona o projeto desejado.
 
-2 - O administrador preenche os campos necessários para o cadastro; 
+2 - O administrador seleciona a opção de criar atividade; 
 
-3 - O administrador submete o processo;
+3 - O administrador preenche os campos necessários para o cadastro; 
 
-4 - O sistema exibe uma mensagem de confirmação;
+4 - O administrador submete a atividade;
 
-5 - O caso de uso é encerrado.
+5 - O sistema exibe uma mensagem de confirmação;
+
+6 - O caso de uso é encerrado.
 
 ###2.2.2  Fluxos Alternativos
 
-####2.2.2.1 Editar Processo
+####2.2.2.1 Editar atividade
 
-1 - No passo 1 do fluxo básico, o administrador selecione a opção editar processo.
+1 - No passo 1 do fluxo básico, o administrador seleciona a atividade desejada .
 
 2 - Estende o caso de uso ‘Visualizar Processo’;
 
-3 - O administrador seleciona o processo que deseja editar;
+3 - O sistema exibe as opções de edição que a atividade possui;
 
-4 - O sistema exibe as opções de edição que o processo possui;
+4 - O administrador efetua a edição desejada;
 
-5 - O administrador seleciona a opção de ‘adição de atividade’;
+5 - O sistema apresenta um formulário com informações a serem preenchidas para edição de uma atividade;
 
-6 - O sistema apresenta um formulário com informações a serem preenchidas para adição de uma nova atividade;
+6 - O administrador preenche todas as informações necessárias e submete o formulário;
 
-7 - O administrador preenche todas as informações necessárias e submete o formulário;
+7 - O sistema informa que a edição foi realizada com sucesso;
 
-8 - O sistema informa que a edição foi realizada com sucesso;
-
-9 - O caso de uso é encerrado. 
+8 - O caso de uso é encerrado. 
 
 ####2.2.2.2 Deletar atividade
 
-1 - No passo 5 do Fluxo Alterntivo 1 (FA1), o administrador seleciona a opção de deleção de atividades;
+1 - No passo 3 do Fluxo Alterntivo 1 (FA1), o administrador seleciona a opção de deleção de atividades;
 
 2 - O sistema exibe as atividades que podem ser excluídas;
 
@@ -92,36 +112,6 @@ confirmar ou negar;
 5 - O administrador confirma a exclusão da atividade;
 
 6 - O caso de uso é encerrado.
-
-####2.2.2.3 Editar atividade
-
-1 - No passo 5 do Fluxo Alterntivo 1 (FA1), o administrador seleciona a opção de edição de atividades;
-
-2 - O sistema exibe as atividades que podem ser editadas;
-
-3 - O administrador informa a atividade que deseja editar;
-
-4 - O sistema exibe uma mensagem perguntando se o usuário têm certeza do que esta fazendo com opções de confirmar ou negar;
-
-5 - O administrador confirma a edição da atividade;
-
-6 - O caso de uso é encerrado.
-
-####2.2.2.4  Excluir Processo
-
-1- No passo 1 do fluxo básico, o administrador selecione a opção excluir processo.
-
-2 - Estende o caso de uso ‘Visualizar Processo’;
-
-3 - O administrador seleciona o processo que deseja excluir;
-
-5 - O sistema exibe uma mensagem perguntando se o usuário tem certeza do que está fazendo com opções de confirmar ou negar.
-
-6 - O administrador confirma a exclusão do processo;
-
-7 - O sistema informa que a exclusão foi realizada com sucesso;
-
-8 - O caso de uso é encerrado. 
 
 ##2.3.  Fluxo de Exceção
 
@@ -135,11 +125,11 @@ confirmar ou negar;
 
 ##2.4. Condições Prévias
 
-###2.4.1 < Condição Pŕeviva Um >
+###2.4.1. Estar  Logado
 
-O ator deve estar com uma sessão inicializada.
+O ator deve estar logado.
 
-###2.4.2 < Condição Prévia Dois >
+###2.4.2 Ser Administrador
 
 O ator deve ser um Administrador.
 
@@ -147,11 +137,9 @@ O ator deve ser um Administrador.
 
 ###2.5.1 < Condição Posterior Um >
 
-Mensagem informando que a intenção foi realizada com sucesso
+Mensagem informando que a intenção foi realizada com sucesso.
 
 ##2.6. Observações
-
-###2.6.1 <Nome do Ponto de Extensão>
 
 O administrador pode cancelar sua ação a qualquer momento finalizando o caso de uso.
 
