@@ -169,13 +169,13 @@ Mensagem informando que a intenção foi realizada com sucesso.
 
 O administrador pode cancelar sua ação a qualquer momento finalizando o caso de uso.
 
-#2. Visualizar Processo
-##2.1 Breve Descrição
+#3. Visualizar Processo
+##3.1 Breve Descrição
 
 Este caso define a permissão de que o usuário do tipo funcionário deve conseguir visualizar o processo por inteiro em forma de um fluxograma, facilitando assim o entendimento e dando uma visão geral do processo. 
 
-##2.2 Fluxo de Eventos
-###2.2.1 Fluxo Básico
+##3.2 Fluxo de Eventos
+###3.2.1 Fluxo Básico
 
 1 - O funcionário seleciona o projeto desejado; 
 
@@ -185,9 +185,9 @@ Este caso define a permissão de que o usuário do tipo funcionário deve conseg
 
 4 - O caso de uso é encerrado. 
 
-###2.2.2  Fluxos Alternativos
+###3.2.2  Fluxos Alternativos
 
-####2.2.2.1 Exibir atividade
+####3.2.2.1 Exibir atividade
 
 1 - No passo 3 do fluxo básico o usuário seleciona uma atividade a ser exibida.
 
@@ -197,25 +197,25 @@ Este caso define a permissão de que o usuário do tipo funcionário deve conseg
 
 4 - O caso de uso é encerrado.
 
-##2.3.  Fluxo de Exceção
+##3.3.  Fluxo de Exceção
 
 Não há.
 
-##2.4. Condições Prévias
+##3.4. Condições Prévias
 
-###2.4.1. Estar  Logado
+###3.4.1. Estar  Logado
 
 O ator deve estar logado.
 
-###2.4.2 Ser Usuário
+###3.4.2 Ser Usuário
 
 O ator deve ser um Usuário.
 
-###2.4.3 Haver Projetos Cadastrados
+###3.4.3 Haver Projetos Cadastrados
 
 Deve haver projetos previamente cadastrados.
 
-##2.5. Condições Posteriores
+##3.5. Condições Posteriores
 
 Não há
 
