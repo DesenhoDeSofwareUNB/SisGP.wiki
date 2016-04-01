@@ -57,7 +57,7 @@ confirmar ou negar;
 
 ###1.3.1 Mensagem de Erro
 
-1. Se algum campo não for preenchido de acordo com as regras de negócio, no passo 3 do Fluxo Básico, caso haja algum erro na autenticação relacionado aos dados informados;
+1 - Se algum campo não for preenchido de acordo com as regras de negócio, no passo 3 do Fluxo Básico, caso haja algum erro na autenticação relacionado aos dados informados;
 		
 2 -O sistema informa o erro ao ator. 
 
@@ -585,4 +585,73 @@ Mensagem informando que a intenção foi realizada com sucesso.
 ##8.6. Observações
 
 O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
+
+
+#9. Designar Atividades a Usuários
+
+##9.1 Breve Descrição
+
+Este caso de uso permite ao administrador designar atividades à usuários específicos.
+
+##9.2. Fluxo de Eventos
+###9.2.1 Fluxo Básico
+
+1 - O administrador seleciona o projeto desejado; 
+
+2 - O administrador a atividade do processo para qual deseja desginar algum usuário; 
+
+3 - O administrador seleciona a opção "Adicionar Usuário";
+
+4 - O sistema exibe a tela com os usuários pertencentes ao projeto;
+
+5 - O Administrador seleciona os usuários que deseja.
+
+6 - O Administrador seleciona a opção "Concluir".
+
+7 - O sistema processa as informações.
+
+8 - O sistema retorna uma mensagem de sucesso.
+
+9 - O sistema retorna à tela do processo.
+
+10 - O caso de uso é encerrado. 
+
+###9.2.2 Fluxos Alternativos
+
+####9.2.2.1 Deletar Usuário Designado 
+
+1 - A partir do passo 1 do Fluxo Básico, o Administrador seleciona a opção "Retirar Usuário";
+
+2 - O sistema mostra a tela de usuários desginados para a atividade selecionada;
+
+3 - O Administrador seleciona os usuários que deseja deletar;
+
+4 - O administrador seleciona a opção de "Concluir";
+
+5 - O sistema exibe uma mensagem perguntando se o usuário têm certeza do que esta fazendo com opções de 
+confirmar ou negar;
+
+6 -  O administrador confirma a exclusão do projeto;
+
+7 - O caso de uso é encerrado.
+
+##9.3. Fluxos de Exceção
+
+Não há
+
+##9.4. Condições Prévias
+
+###9.4.1 Ser Administrador
+
+É necessário que o ator seja administrador do projeto parar designar usuários para as atividades.
+
+###9.4.2 Ser Usuário do Projeto
+
+É necessário que o ator seja um usuário pertencente ao projeto para ser designado a uma atividade.
+ 
+##9.5. Condições Posteriores
+
+###9.5.1 Mensagem de Sucesso
+
+Mensagem informando que a intenção foi realizada com sucesso
 
