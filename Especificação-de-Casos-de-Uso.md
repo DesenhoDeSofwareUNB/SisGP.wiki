@@ -26,29 +26,30 @@ Este caso de uso permite ao administrador manter projetos dentro da aplicação,
 
 2 - Estende o caso de uso ‘Visualizar Projeto’;
 
-3 - O sistema exibe as opções de edição que o processo possui;
+3 - O sistema exibe as opções de edição que o projeto possui;
 
-4 - O administrador seleciona a opção de ‘adição de atividade’;
+4 - O administrador seleciona a opção de "Adicionar Projeto";
 
-5 - O sistema apresenta um formulário com informações a serem preenchidas para adição de uma nova atividade;
+5 - O sistema apresenta um formulário com informações a serem preenchidas para adição de um novo projeto;
 
 6 - O administrador preenche todas as informações necessárias e submete o formulário;
 
 7 - O sistema informa que a edição foi realizada com sucesso;
+
 8 - O caso de uso é encerrado. 
 
 ####1.2.2.2 Deletar Projeto
 
-1 - No passo 5 do Fluxo Alterntivo 1 (FA1), o administrador seleciona a opção de deleção de atividades;
+1 - No passo 5 do Fluxo Alterntivo 1, o administrador seleciona a opção de deleção de projeto;
 
-2 - O sistema exibe as atividades que podem ser excluídas;
+2 - O sistema exibe os projeto que podem ser excluídos;
 
-3 - O administrador informa a atividade que deseja excluir;
+3 - O administrador informa o projeto que deseja excluir;
 
 4 - O sistema exibe uma mensagem perguntando se o usuário têm certeza do que esta fazendo com opções de 
 confirmar ou negar;
 
-5 - O administrador confirma a exclusão da atividade;
+5 - O administrador confirma a exclusão do projeto;
 
 6 - O caso de uso é encerrado.
 
@@ -108,7 +109,7 @@ Este caso de uso permite ao administrador manter atividades dentro da aplicaçã
 
 1 - No passo 1 do fluxo básico, o administrador seleciona a atividade desejada .
 
-2 - Estende o caso de uso ‘Visualizar Processo’;
+2 - Estende o caso de uso "Visualizar Processo";
 
 3 - O sistema exibe as opções de edição que a atividade possui;
 
@@ -191,9 +192,7 @@ Este caso define a permissão de que o usuário do tipo funcionário deve conseg
 
 2 - O sistema mostra as informações referentes à atividade.
 
-3 - Estende o caso de uso Manter Feedbacks.
-
-4 - O caso de uso é encerrado.
+3 - O caso de uso é encerrado.
 
 ##3.3.  Fluxo de Exceção
 
@@ -304,7 +303,7 @@ Este caso tem como objetivo criar portfólios a partir de projetos criados.
 
 5 - O sistema processa as informações. 
 
-6 - O sistema cria o Portfólio com os projetos selecionaodos.
+6 - O sistema cria o Portfólio com os projetos selecionados.
 
 7 - O caso de uso é encerrado
 
@@ -318,7 +317,7 @@ Este caso tem como objetivo criar portfólios a partir de projetos criados.
 
 3 - O administrador efetua a edição desejada;
 
-4 - O administrador o formulário;
+4 - O administrador envia o formulário;
 
 5 - O sistema informa que a edição foi realizada com sucesso;
 
@@ -335,7 +334,7 @@ Este caso tem como objetivo criar portfólios a partir de projetos criados.
 4 - O sistema exibe uma mensagem perguntando se o usuário têm certeza do que esta fazendo com opções de 
 confirmar ou negar;
 
-5 - O administrador confirma a exclusão do potfólio;
+5 - O administrador confirma a exclusão do portfólio;
 
 6 - O caso de uso é encerrado.
 
@@ -368,3 +367,222 @@ Mensagem informando que a intenção foi realizada com sucesso.
 ##5.6. Observações
 
 O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
+
+#6. Manter Feedback de Atividade
+
+##6.1 Breve Descrição
+
+Este caso tem como objetivo criar feedbacks a partir de atividades criadas por outros usuários.
+
+##6.2. Fluxo de Eventos
+###6.2.1 Fluxo Básico
+
+1 - O Usuário seleciona o projeto desejado.
+
+2 - O Sistema mostra o processo referente ao projeto.
+
+3 - O Usuário seleciona a atividade desejada.
+
+4 - O Sistema mostra uma tela com campo de digitação para o feedback. 
+
+5 - O usuário digita o feedback e clica em "enviar". 
+
+6 - O sistema process as informações.
+
+7 - O Sistema gera uma mensagem se sucesso.
+
+8 - O sistema retorna à tela da atividade com o respectivo feedback salvo.
+ 
+9 - O caso de uso é encerrado
+
+###6.2.2 Fluxos Alternativos
+
+###6.2.2.1 Editar Feedbacks de atividades
+
+1 - A partir do passo 3 do fluxo básico, o usuário seleciona o feedback desejado.
+
+2 - O sistema exibe as opções de edição que o feedback possui;
+
+3 - O usuário efetua a edição desejada;
+
+4 - O usuário envia o formulário;
+
+5 - O sistema informa que a edição foi realizada com sucesso;
+
+6 - O caso de uso é encerrado. 
+
+####6.2.2.2 Deletar Feedbacks
+
+1 - A partir do passo 3 do fluxo básico, o usuário seleciona o feedback desejado.
+
+2 - O sistema exibe as opções de edição que o portfólio possui;
+
+3 - O ator seleciona a opção "Deletar".
+
+4 - O sistema exibe uma mensagem perguntando se o usuário têm certeza do que esta fazendo com opções de 
+confirmar ou negar;
+
+5 - O usuário confirma a exclusão do feedback;
+
+6 - O caso de uso é encerrado.
+
+##6.3. Fluxos de Exceção
+
+###6.3.1 Cancelamento de Deleção
+
+1 - No passo 4 do fluxo alternativo "Deletar Portfólio", o administrador cancela a deleção do feedback.
+		
+2 - O sistema informa ao administrador que o feedback não pode ser deletado.
+
+3- O fluxo retorna ao passo 2 do fluxo alternativo "Deletar Feedback".
+
+##6.4. Condições Prévias
+
+###6.4.1 Alterações de feedbacks só podem ser feitas por seus autores.
+
+Para a edição de um feedback, é necessário ser o autor do mesmo.
+ 
+###6.4.2 Deleções de feedbacks só podem ser feitas por seus autores. 
+
+Para ser possível deletar um feedback, é necessário ser o autor do mesmo
+
+##6.5. Condições Posteriores
+
+###6.5.1 Mensagem de Sucesso
+
+Mensagem informando que a intenção foi realizada com sucesso.
+
+##6.6. Observações
+
+O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
+
+
+#6. Adicionar Usuários
+
+##6.1 Breve Descrição
+
+Este caso tem como objetivo adicionar usuários à um determinado projeto.
+
+##6.2. Fluxo de Eventos
+###6.2.1 Fluxo Básico
+
+1 - O Administrador seleciona o projeto desejado.
+
+2 - O Sistema mostra o processo referente ao projeto.
+
+3 - O Usuário seleciona a opção "Adicionar Usuários".
+
+4 - O Usuário seleciona os usuários desejados.
+
+5 - O usuário selecionar a opção "Concluir". 
+
+6 - O sistema processa as informações.
+
+7 - O Sistema gera uma mensagem se sucesso.
+
+8 - O sistema retorna à tela da processo com os usuários adicionados.
+
+9 - O sistema envia um e-mail aos usuários que foram adicionados ao projeto.
+ 
+10 - O caso de uso é encerrado
+
+###6.2.2 Fluxos Alternativos
+
+####6.2.2.1 Deletar Usuários
+
+1 - A partir do passo 1 do fluxo básico, o usuário seleciona o usuário desejado.
+
+2 - O sistema exibe as opção de "Deletar"
+
+3 - O sistema exibe uma mensagem perguntando se o usuário têm certeza do que esta fazendo com opções de 
+confirmar ou negar;
+
+4 - O usuário confirma a exclusão do usuário;
+
+5 - O caso de uso é encerrado.
+
+##6.3. Fluxos de Exceção
+
+###6.3.1 Cancelamento de Deleção
+
+1 - No passo 3 do fluxo alternativo "Deletar Usuário", o administrador cancela a deleção do mesmo.
+		
+2 - O sistema informa ao administrador que o usuário não pode ser deletado.
+
+3- O fluxo retorna ao passo 2 do fluxo alternativo "Deletar Usuário".
+
+##6.4. Condições Prévias
+
+###6.4.1 Somente Administradores podem adicionar usuários.
+
+É necessário ser um administrador para adicionar usuários à projetos.
+ 
+###6.4.2 Somente Administradores podem deletar usuários.
+
+É necessário ser um administrador para deletar usuários de projetos.
+
+##6.5. Condições Posteriores
+
+###6.5.1 Mensagem de Sucesso
+
+Mensagem informando que a intenção foi realizada com sucesso.
+
+##6.6. Observações
+
+O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
+
+#7. Visualizar Cronograma
+
+##7.1 Breve Descrição
+
+Este caso de uso tem como objetivo permitir que o usuário visualize o cronograma referente à uma projeto.
+
+##7.2. Fluxo de Eventos
+###7.2.1 Fluxo Básico
+
+1 - O Usuário seleciona o projeto desejado.
+
+2 - O Sistema mostra o processo referente ao projeto.
+
+3 - O Usuário seleciona a opção "Cronograma".
+
+4 - O Sistema gera a tela de cronograma com as datas já estipuladas.
+ 
+5 - O caso de uso é encerrado
+
+###7.2.2 Fluxos Alternativos
+
+####7.2.2.1 Alterar Data de Cronograma
+
+1 - A partir do passo 3 do fluxo alternativo "Editar Atividade" do caso de uso "Manter Atividade", o usuário seleciona a edição desejada.
+
+2 - O sistema exibe as opção de edição.
+
+3 - O usuário efetua as edições desejadas e seleciona a opção "Enviar".
+
+4 - O sistema processa as informações;
+
+5 - O Sistema retorna a tela do processo com as datas alteradas.
+
+6 - O caso de uso é encerrado.
+
+##7.3. Fluxos de Exceção
+
+Não há.
+
+##7.4. Condições Prévias
+
+###7.4.1 É necessário haver projetos previamente cadastrados.
+
+É necessário que haja processos previamente cadastrados para que seja possível visualizar o respectivo cronograma.
+
+##7.5. Condições Posteriores
+
+###7.5.1 Mensagem de Sucesso
+
+Mensagem informando que a intenção foi realizada com sucesso.
+
+##7.6. Observações
+
+O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
+
