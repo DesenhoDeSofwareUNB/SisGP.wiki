@@ -1,5 +1,5 @@
 
-#1. Nome do Caso de Uso
+#1. Manter Projeto
 
 ##1.1 Breve Descrição
 
@@ -37,12 +37,20 @@
 ###1.6.1 <Nome do Ponto de Extensão>
 
 
-#2. Nome do Caso de Uso
+#2. Manter Processo
 
 ##2.1 Breve Descrição
 
+Este caso de uso permite ao administrador manter processos dentro da aplicação, podendo criar, editar, visualizar e excluir um processo.
+
 ##2.2 Fluxo de Eventos
 ###2.2.1 Fluxo Básico
+
+1 - O administrador seleciona a opção de criar processo; 
+2 - O administrador preenche os campos necessários para o cadastro; 
+3 - O administrador submete o processo;
+4 - O sistema exibe uma mensagem de confirmação;
+5 - O caso de uso é encerrado.
 
 ###2.2.2  Fluxos Alternativos
 
