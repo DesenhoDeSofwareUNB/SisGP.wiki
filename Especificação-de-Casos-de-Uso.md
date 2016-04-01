@@ -23,39 +23,65 @@ Este caso de uso permite ao administrador manter projetos dentro da aplicação,
 ####1.2.2.1 Editar Projeto
 
 1 - O administrador seleciona um projeto e escolhe a opção editar projeto.
+
 2 - Estende o caso de uso ‘Visualizar Projeto’;
+
 3 - O sistema exibe as opções de edição que o processo possui;
+
 4 - O administrador seleciona a opção de ‘adição de atividade’;
+
 5 - O sistema apresenta um formulário com informações a serem preenchidas para adição de uma nova atividade;
+
 6 - O administrador preenche todas as informações necessárias e submete o formulário;
+
 7 - O sistema informa que a edição foi realizada com sucesso;
 8 - O caso de uso é encerrado. 
 
 ####1.2.2.2 Deletar Projeto
 
 1 - No passo 5 do Fluxo Alterntivo 1 (FA1), o administrador seleciona a opção de deleção de atividades;
+
 2 - O sistema exibe as atividades que podem ser excluídas;
+
 3 - O administrador informa a atividade que deseja excluir;
-4 - O sistema exibe uma mensagem perguntando se o usuário têm certeza do que esta fazendo com opções de confirmar ou negar;
+
+4 - O sistema exibe uma mensagem perguntando se o usuário têm certeza do que esta fazendo com opções de 
+confirmar ou negar;
+
 5 - O administrador confirma a exclusão da atividade;
+
 6 - O caso de uso é encerrado.
 
-##1.3. Requisitos Especiais
+##1.3. Fluxos de Exceção
 
-###1.3.1 < Primeiro Requisito Especial >
- 
+###1.3.1 Mensagem de Erro
+
+1. Se algum campo não for preenchido de acordo com as regras de negócio, no passo 3 do Fluxo Básico, caso haja algum erro na autenticação relacionado aos dados informados;
+		
+2 -O sistema informa o erro ao ator. 
+
+3- O fluxo retorna ao passo 2 do fluxo básico.
+
 ##1.4. Condições Prévias
 
-###1.4.1 < Condição Prévia Um >
+###1.4.1 Estar Logado
 
+É necessário que o ator esteja logado.
+
+###1.4.2 Ser Usuário do Projeto
+
+É necessário que o ator seja um usuário escolhido pelo Admnistrador.
+ 
 ##1.5. Condições Posteriores
 
-###1.5.1 < Condição Posterior Um >
- 
+###1.5.1 Mensagem de Sucesso
 
-##1.6. Pontos de Extensão
+Mensagem informando que a intenção foi realizada com sucesso
 
-###1.6.1 <Nome do Ponto de Extensão>
+##1.6. Observações
+
+O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
+
 
 
 #2. Manter Atividade
@@ -135,7 +161,7 @@ O ator deve ser um Administrador.
 
 ##2.5. Condições Posteriores
 
-###2.5.1 < Condição Posterior Um >
+###2.5.1 Mensagem de Sucesso
 
 Mensagem informando que a intenção foi realizada com sucesso.
 
