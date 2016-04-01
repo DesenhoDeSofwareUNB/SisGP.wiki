@@ -80,7 +80,7 @@ Este caso de uso permite ao administrador manter processos dentro da aplicação
 
 ####2.2.2.2 Deletar atividade
 
- - No passo 5 do Fluxo Alterntivo 1 (FA1), o administrador seleciona a opção de deleção de atividades;
+1 - No passo 5 do Fluxo Alterntivo 1 (FA1), o administrador seleciona a opção de deleção de atividades;
 
 2 - O sistema exibe as atividades que podem ser excluídas;
 
