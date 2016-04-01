@@ -82,8 +82,6 @@ Mensagem informando que a intenção foi realizada com sucesso
 
 O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
 
-
-
 #2. Manter Atividade
 ##2.1 Breve Descrição
 
@@ -219,3 +217,154 @@ Deve haver projetos previamente cadastrados.
 
 Não há
 
+#4. Manter Login
+
+##4.1 Breve Descrição
+
+Este caso tem como objetivo validar o login e a senha do ator.
+
+##4.2. Fluxo de Eventos
+###4.2.1 Fluxo Básico
+
+1. O sistema disponibiliza tela para o ator informar os dados do login.
+
+2. O ator informa os dados de entrada.
+
+3. O ator seleciona a opção “Entrar”.
+
+4. O sistema valida os dados informados. 
+
+5. O sistema processa as informações do ator. 
+
+6. O sistema exibe a tela inicial do sistema.
+
+7. O caso de uso é encerrado
+
+###4.2.2 Fluxos Alternativos
+
+####4.2.2.1 Esqueceu senha
+
+1. O ator seleciona a opção “Clique Aqui”.
+
+2. O sistema disponibiliza tela para o ator informar os dados para recuperar senha.
+
+3. O ator informa os dados de entrada.
+
+4. O ator seleciona a opção “Enviar”.
+
+5. O sistema envia e-mail para o usuário com a nova senha.
+
+6. O sistema exibe mensagem de confirmação do envio.
+
+7. O caso de uso é encerrado.
+
+##4.3. Fluxos de Exceção
+
+###4.3.1 Mensagem de Erro
+
+1. Se algum campo não for preenchido de acordo com as regras de negócio, no passo 3 do Fluxo Básico, caso haja algum erro na autenticação relacionado aos dados informados;
+		
+2 -O sistema informa o erro ao ator. 
+
+3- O fluxo retorna ao passo 2 do fluxo básico.
+
+##4.4. Condições Prévias
+
+Não há.
+ 
+##4.5. Condições Posteriores
+
+###4.5.1 Mensagem de Sucesso
+
+Mensagem informando que a intenção foi realizada com sucesso.
+
+###4.5.2 Usufruto do Sistema
+
+Após executado este caso de uso, o ator poderá usufruir das suas permissões no sistema.
+
+##4.6. Observações
+
+O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
+
+#5. Manter Portfólio
+
+##5.1 Breve Descrição
+
+Este caso tem como objetivo criar portfólios a partir de projetos criados.
+##5.2. Fluxo de Eventos
+###5.2.1 Fluxo Básico
+
+1 - O Administrador seleciona a opção "Criar Portfólios" 
+
+2 - O Sistema mostra os projetos criados por este Administrador.
+
+3 - O Administrador seleciona os projetos desejados
+
+4 - O Administrador seleciona a opção "Adicionar". 
+
+5 - O sistema processa as informações. 
+
+6 - O sistema cria o Portfólio com os projetos selecionaodos.
+
+7 - O caso de uso é encerrado
+
+###5.2.2 Fluxos Alternativos
+
+###5.2.2.1 Editar Portfólios
+
+1 - O administrador seleciona o potfólio desejado.
+
+2 - O sistema exibe as opções de edição que o portfólio possui;
+
+3 - O administrador efetua a edição desejada;
+
+4 - O administrador o formulário;
+
+5 - O sistema informa que a edição foi realizada com sucesso;
+
+6 - O caso de uso é encerrado. 
+
+####5.2.2.2 Deletar Portfólios
+
+1. O ator seleciona o portfólio desejado.
+
+2 - O sistema exibe as opções de edição que o portfólio possui;
+
+3 - O ator seleciona a opção "Deletar".
+
+4 - O sistema exibe uma mensagem perguntando se o usuário têm certeza do que esta fazendo com opções de 
+confirmar ou negar;
+
+5 - O administrador confirma a exclusão do potfólio;
+
+6 - O caso de uso é encerrado.
+
+##5.3. Fluxos de Exceção
+
+###5.3.1 Cancelamento de Deleção
+
+1 - No passo 4 do fluxo alternativo "Deletar Portfólio", o administrador cancela a deleção do portfólio.
+		
+2 - O sistema informa ao administrador que o portfólio não pode ser deletado.
+
+3- O fluxo retorna ao passo 2 do fluxo alternativo "Deletar Portfólio".
+
+##5.4. Condições Prévias
+
+###5.4.1 Haver Projetos Previamente Cadastrados
+
+Para a criação de um novo portfólio, é necessário que haja projetos previamente cadastrados.
+ 
+###5.4.2 É necessário ser administrador do projeto
+
+Para criar um portfólio de projetos, é necessário ser admnistrador dos projetos.
+
+##5.5. Condições Posteriores
+
+###5.5.1 Mensagem de Sucesso
+
+Mensagem informando que a intenção foi realizada com sucesso.
+
+##5.6. Observações
+
+O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
