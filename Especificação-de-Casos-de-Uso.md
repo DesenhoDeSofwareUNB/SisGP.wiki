@@ -457,14 +457,14 @@ Mensagem informando que a intenção foi realizada com sucesso.
 O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
 
 
-#6. Adicionar Usuários
+#7. Adicionar Usuários
 
-##6.1 Breve Descrição
+##7.1 Breve Descrição
 
 Este caso tem como objetivo adicionar usuários à um determinado projeto.
 
-##6.2. Fluxo de Eventos
-###6.2.1 Fluxo Básico
+##7.2. Fluxo de Eventos
+###7.2.1 Fluxo Básico
 
 1 - O Administrador seleciona o projeto desejado.
 
@@ -486,9 +486,9 @@ Este caso tem como objetivo adicionar usuários à um determinado projeto.
  
 10 - O caso de uso é encerrado
 
-###6.2.2 Fluxos Alternativos
+###7.2.2 Fluxos Alternativos
 
-####6.2.2.1 Deletar Usuários
+####7.2.2.1 Deletar Usuários
 
 1 - A partir do passo 1 do fluxo básico, o usuário seleciona o usuário desejado.
 
@@ -501,9 +501,9 @@ confirmar ou negar;
 
 5 - O caso de uso é encerrado.
 
-##6.3. Fluxos de Exceção
+##7.3. Fluxos de Exceção
 
-###6.3.1 Cancelamento de Deleção
+###7.3.1 Cancelamento de Deleção
 
 1 - No passo 3 do fluxo alternativo "Deletar Usuário", o administrador cancela a deleção do mesmo.
 		
@@ -511,34 +511,34 @@ confirmar ou negar;
 
 3- O fluxo retorna ao passo 2 do fluxo alternativo "Deletar Usuário".
 
-##6.4. Condições Prévias
+##7.4. Condições Prévias
 
-###6.4.1 Somente Administradores podem adicionar usuários.
+###7.4.1 Somente Administradores podem adicionar usuários.
 
 É necessário ser um administrador para adicionar usuários à projetos.
  
-###6.4.2 Somente Administradores podem deletar usuários.
+###7.4.2 Somente Administradores podem deletar usuários.
 
 É necessário ser um administrador para deletar usuários de projetos.
 
-##6.5. Condições Posteriores
+##7.5. Condições Posteriores
 
-###6.5.1 Mensagem de Sucesso
+###7.5.1 Mensagem de Sucesso
 
 Mensagem informando que a intenção foi realizada com sucesso.
 
-##6.6. Observações
+##7.6. Observações
 
 O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
 
-#7. Visualizar Cronograma
+#8. Visualizar Cronograma
 
-##7.1 Breve Descrição
+##8.1 Breve Descrição
 
 Este caso de uso tem como objetivo permitir que o usuário visualize o cronograma referente à uma projeto.
 
-##7.2. Fluxo de Eventos
-###7.2.1 Fluxo Básico
+##8.2. Fluxo de Eventos
+###8.2.1 Fluxo Básico
 
 1 - O Usuário seleciona o projeto desejado.
 
@@ -550,9 +550,9 @@ Este caso de uso tem como objetivo permitir que o usuário visualize o cronogram
  
 5 - O caso de uso é encerrado
 
-###7.2.2 Fluxos Alternativos
+###8.2.2 Fluxos Alternativos
 
-####7.2.2.1 Alterar Data de Cronograma
+####8.2.2.1 Alterar Data de Cronograma
 
 1 - A partir do passo 3 do fluxo alternativo "Editar Atividade" do caso de uso "Manter Atividade", o usuário seleciona a edição desejada.
 
@@ -566,23 +566,23 @@ Este caso de uso tem como objetivo permitir que o usuário visualize o cronogram
 
 6 - O caso de uso é encerrado.
 
-##7.3. Fluxos de Exceção
+##8.3. Fluxos de Exceção
 
 Não há.
 
-##7.4. Condições Prévias
+##8.4. Condições Prévias
 
-###7.4.1 É necessário haver projetos previamente cadastrados.
+###8.4.1 É necessário haver projetos previamente cadastrados.
 
 É necessário que haja processos previamente cadastrados para que seja possível visualizar o respectivo cronograma.
 
-##7.5. Condições Posteriores
+##8.5. Condições Posteriores
 
-###7.5.1 Mensagem de Sucesso
+###8.5.1 Mensagem de Sucesso
 
 Mensagem informando que a intenção foi realizada com sucesso.
 
-##7.6. Observações
+##8.6. Observações
 
 O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
 
