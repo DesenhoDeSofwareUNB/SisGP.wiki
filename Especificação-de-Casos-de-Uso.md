@@ -760,56 +760,37 @@ Este caso de uso permite ao administrador finalizar a atividade que for concluí
 ##12.2. Fluxo de Eventos
 ###12.2.1 Fluxo Básico
 
-1 - O administrador seleciona a opção de criar projeto; 
+1 - O administrador seleciona o projeto desejado; 
 
-2 - O administrador preenche os campos necessários para o cadastro; 
+2 - O administrador seleciona a atividade desejada; 
 
-3 - O administrador submete o projeto;
+3 - O administrador seleciona a opção "Finalizar";
 
-4 - O sistema exibe uma mensagem de confirmação;
+4 - O sistema envia uma mensagem de confirmação, com as opções de confirmar ou recusar a operação;
 
-5 - O caso de uso é encerrado.
+5 - O administrador seleciona a opção de confirmar;
+
+6 - O sistema finaliza a atividade do processo;
+
+7 - O sistema envia uma mensagem de confirmação de finalização de atividade;
+
+8 - O caso de uso é encerrado.
 
 ###12.2.2 Fluxos Alternativos
 
-####12.2.2.1 Editar Projeto
+####12.2.2.1 Negação da Mensagem de Confirmação 
 
-1 - O administrador seleciona um projeto e escolhe a opção editar projeto.
+1 - A partir do passo 4 do fluxo básico, o administrador selecionar a opção de "Não Finalizar";
 
-2 - Estende o caso de uso ‘Visualizar Projeto’;
+2 - O sistema aborta o caso de uso;
 
-3 - O sistema exibe as opções de edição que o projeto possui;
-
-4 - O administrador seleciona a opção de "Adicionar Projeto";
-
-5 - O sistema apresenta um formulário com informações a serem preenchidas para adição de um novo projeto;
-
-6 - O administrador preenche todas as informações necessárias e submete o formulário;
-
-7 - O sistema informa que a edição foi realizada com sucesso;
-
-8 - O caso de uso é encerrado. 
-
-####12.2.2.2 Deletar Projeto
-
-1 - No passo 5 do Fluxo Alterntivo 1, o administrador seleciona a opção de deleção de projeto;
-
-2 - O sistema exibe os projeto que podem ser excluídos;
-
-3 - O administrador informa o projeto que deseja excluir;
-
-4 - O sistema exibe uma mensagem perguntando se o usuário têm certeza do que esta fazendo com opções de 
-confirmar ou negar;
-
-5 - O administrador confirma a exclusão do projeto;
-
-6 - O caso de uso é encerrado.
+3 - O caso de uso se encerra;
 
 ##12.3. Fluxos de Exceção
 
 ###12.3.1 Mensagem de Erro
 
-1 - Se algum campo não for preenchido de acordo com as regras de negócio, no passo 3 do Fluxo Básico, caso haja algum erro na autenticação relacionado aos dados informados;
+1 - Se a atividade não puder ser finalizada, o sistema enviará uma mensagem de erro;
 		
 2 -O sistema informa o erro ao ator. 
 
@@ -821,9 +802,9 @@ confirmar ou negar;
 
 É necessário que o ator esteja logado.
 
-###12.4.2 Ser Usuário do Projeto
+###12.4.2 Ser Administrador do Projeto
 
-É necessário que o ator seja um usuário escolhido pelo Admnistrador.
+É necessário que o ator seja administrador do projeto.
  
 ##12.5. Condições Posteriores
 
@@ -832,5 +813,69 @@ confirmar ou negar;
 Mensagem informando que a intenção foi realizada com sucesso
 
 ##12.6. Observações
+
+O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
+
+#13. Finalizar Atividade
+##13.1 Breve Descrição
+
+Este caso de uso permite ao administrador finalizar a atividade que for concluída.
+
+##13.2. Fluxo de Eventos
+###13.2.1 Fluxo Básico
+
+1 - O administrador seleciona o projeto desejado; 
+
+2 - O administrador seleciona a atividade desejada; 
+
+3 - O administrador seleciona a opção "Finalizar";
+
+4 - O sistema envia uma mensagem de confirmação, com as opções de confirmar ou recusar a operação;
+
+5 - O administrador seleciona a opção de confirmar;
+
+6 - O sistema finaliza a atividade do processo;
+
+7 - O sistema envia uma mensagem de confirmação de finalização de atividade;
+
+8 - O caso de uso é encerrado.
+
+###13.2.2 Fluxos Alternativos
+
+####13.2.2.1 Negação da Mensagem de Confirmação 
+
+1 - A partir do passo 4 do fluxo básico, o administrador selecionar a opção de "Não Finalizar";
+
+2 - O sistema aborta o caso de uso;
+
+3 - O caso de uso se encerra;
+
+##13.3. Fluxos de Exceção
+
+###13.3.1 Mensagem de Erro
+
+1 - Se a atividade não puder ser finalizada, o sistema enviará uma mensagem de erro;
+		
+2 -O sistema informa o erro ao ator. 
+
+3- O fluxo retorna ao passo 2 do fluxo básico.
+
+##13.4. Condições Prévias
+
+###13.4.1 Estar Logado
+
+É necessário que o ator esteja logado.
+
+###13.4.2 Ser Administrador do Projeto
+
+É necessário que o ator seja administrador do projeto.
+ 
+##13.5. Condições Posteriores
+
+###13.5.1 Mensagem de Sucesso
+
+Mensagem informando que a intenção foi realizada com sucesso
+
+##13.6. Observações
 
 O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
