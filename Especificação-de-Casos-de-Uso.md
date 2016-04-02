@@ -387,7 +387,7 @@ Este caso tem como objetivo criar feedbacks a partir de atividades criadas por o
 
 5 - O usuário digita o feedback e clica em "enviar". 
 
-6 - O sistema process as informações.
+6 - O sistema processa as informações.
 
 7 - O Sistema gera uma mensagem se sucesso.
 
@@ -652,6 +652,103 @@ Não há
 ##9.5. Condições Posteriores
 
 ###9.5.1 Mensagem de Sucesso
+
+Mensagem informando que a intenção foi realizada com sucesso
+
+#10. Marcar Usuários Em Feedbacks
+
+##10.1 Breve Descrição
+
+Este caso de uso permite ao usuário marcar qualquer usuário pertencente ao projeto em feedbacks.
+##10.2. Fluxo de Eventos
+###10.2.1 Fluxo Básico
+
+1 - A partir do passo 4 do fluxo básico do caso de uso "Manter feedback  de atividade", o usuário marca outro usuário ao digitar seu nome de login;
+
+2 - O Usuário seleciona a opção "Enviar";
+
+3 - O Sistema processa as informações;
+
+4 - O sistema envia uma notificação ao usuário que foi marcado no feedback;
+
+###10.2.2 Fluxos Alternativos
+
+Não há.
+
+##10.3. Fluxos de Exceção
+
+Não há.
+
+##10.4. Condições Prévias
+
+###10.4.1 Estar Logado
+
+É necessário que o ator esteja logado.
+
+###10.4.2 Ser Usuário do Projeto
+
+É necessário que o usuário a marcar e a ser marcado sejam usuários escolhido pelo Admnistrador. 
+##10.5. Condições Posteriores
+
+###10.5.1 Mensagem de Sucesso
+
+Mensagem informando que a intenção foi realizada com sucesso
+
+##10.6. Observações
+
+O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
+
+
+#11. Fazer Upload de Arquivos
+
+##11.1 Breve Descrição
+
+Este caso de uso permite ao usuário fazer uploads de arquivos em atividades já existentes.
+
+##11.2. Fluxo de Eventos
+###11.2.1 Fluxo Básico
+
+1 - O Usuário seleciona o projeto desejado;
+
+2 - O Usuário seleciona a atividade do processo que deseja anexar arquivo;
+
+3 - O Sistema mostra uma caixa de Upload de Arquivos;
+
+4 - O usuário seleciona o arquivo que deseja anexar;
+
+5 - O usuário seleciona a opção "Anexar";
+
+6 - O Usuário selecionar a opção "Salvar";
+
+7 - O sistema processa as informações;
+
+8 - O sistema retorna para a tela de processos com o anexo inserido à atividade;
+
+9 - O caso de uso se encerra;
+
+###11.2.2 Fluxos Alternativos
+
+Não há
+
+##11.3. Fluxos de Exceção
+
+###11.3.1 Tamanho ultrapassado
+
+1 - O sistema retornará uma mensagem de erro notificando que o tamanho do arquivo nao foi suportado. 
+
+##11.4. Condições Prévias
+
+###11.4.1 Estar Logado
+
+É necessário que o ator esteja logado.
+
+###11.4.2 Ser Usuário do Projeto
+
+É necessário que o usuário seja participantes do projeto à qual a atividade pertence. 
+
+##11.5. Condições Posteriores
+
+###11.5.1 Mensagem de Sucesso
 
 Mensagem informando que a intenção foi realizada com sucesso
 
