@@ -3,7 +3,7 @@
 
 ##1.1 Breve Descrição
 
-Este caso de uso permite ao administrador manter projetos dentro da aplicação, podendo criar, editar, visualizar e excluir um projeto.
+Este caso de uso permite ao administrador manter projetos dentro da aplicação, sendo assim possível criar, editar, visualizar e excluir um projeto de sua autoria.
 
 ##1.2. Fluxo de Eventos
 ###1.2.1 Fluxo Básico
