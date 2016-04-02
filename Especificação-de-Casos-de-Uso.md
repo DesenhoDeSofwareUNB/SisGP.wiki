@@ -816,49 +816,29 @@ Mensagem informando que a intenção foi realizada com sucesso
 
 O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
 
-#13. Finalizar Atividade
+#13. Visualizar Cronograma Geral de Portfólio
 ##13.1 Breve Descrição
 
-Este caso de uso permite ao administrador finalizar a atividade que for concluída.
+Este caso de uso permite que o administrador visualize o cronograma geral do portfólio selecionado, com todas as datas, de todos os projetos pertencentes a ele.
 
 ##13.2. Fluxo de Eventos
 ###13.2.1 Fluxo Básico
 
-1 - O administrador seleciona o projeto desejado; 
+1 - O administrador seleciona o portfólio desejado; 
 
-2 - O administrador seleciona a atividade desejada; 
+2 - O administrador seleciona a opção "Cronograma de Portfólio"; 
 
-3 - O administrador seleciona a opção "Finalizar";
+3 - O sistema disponibiliza uma tela com o cronograma do portfólio;
 
-4 - O sistema envia uma mensagem de confirmação, com as opções de confirmar ou recusar a operação;
-
-5 - O administrador seleciona a opção de confirmar;
-
-6 - O sistema finaliza a atividade do processo;
-
-7 - O sistema envia uma mensagem de confirmação de finalização de atividade;
-
-8 - O caso de uso é encerrado.
+4 - O caso de uso é encerrado.
 
 ###13.2.2 Fluxos Alternativos
 
-####13.2.2.1 Negação da Mensagem de Confirmação 
-
-1 - A partir do passo 4 do fluxo básico, o administrador selecionar a opção de "Não Finalizar";
-
-2 - O sistema aborta o caso de uso;
-
-3 - O caso de uso se encerra;
+Não há.
 
 ##13.3. Fluxos de Exceção
 
-###13.3.1 Mensagem de Erro
-
-1 - Se a atividade não puder ser finalizada, o sistema enviará uma mensagem de erro;
-		
-2 -O sistema informa o erro ao ator. 
-
-3- O fluxo retorna ao passo 2 do fluxo básico.
+Não há.
 
 ##13.4. Condições Prévias
 
@@ -866,15 +846,17 @@ Este caso de uso permite ao administrador finalizar a atividade que for concluí
 
 É necessário que o ator esteja logado.
 
-###13.4.2 Ser Administrador do Projeto
+###13.4.2 Ser Administrador do Portfólio 
 
-É necessário que o ator seja administrador do projeto.
+É necessário que o ator seja administrador do portfólio.
+
+###13.4.3 Ter pelo menos um projeto cadastrado
+
+É necessário que haja pelo menos um projeto previamente cadastrado dentro do portfólio.
  
 ##13.5. Condições Posteriores
 
-###13.5.1 Mensagem de Sucesso
-
-Mensagem informando que a intenção foi realizada com sucesso
+Não há.
 
 ##13.6. Observações
 
