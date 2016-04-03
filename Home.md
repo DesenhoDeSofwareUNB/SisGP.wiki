@@ -10,4 +10,6 @@
 
 ##Descrição do Sistema
 
+`SisGP é um sistema gerenciador de processos no qual você pode criar um processo totalmente personalizado, com atividades à seu gosto, delimitar responsáveis, prazo, e até mesmo seu projeto e portifólio o qual está vinculado.`
+
 
