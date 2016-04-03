@@ -47,7 +47,7 @@ O SisGP apresenta três camadas de aplicação que são desenvolvidas com essa a
 
 
 ###5. Visão de Processos
-####5.1 - Diagrama de atividade - Fazer Login
+####5.1 - Diagrama de atividade - Gerenciar Processo
 ![](https://github.com/joao-henrique/SisGP/blob/master/ImagensProjeto/DiagramaAtividade%20-%20Fazer%20Login.jpg)
 
 ###6. Visão de Implatação
