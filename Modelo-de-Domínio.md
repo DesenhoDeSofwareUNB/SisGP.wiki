@@ -10,6 +10,9 @@ Nessa seção vamos apresentar or domínios, suas relações.
 ####2.1 - Usuário
 Esse domínio diz respeito ao usuário do sistema, agente que executa algumas atividades iniciais do sistema.
 
+####2.2 - Equipe 
+Grupo de usuários que são definidos pelo Administrador do projeto, eles são responsáveis pelo projeto que estão alocados.
+
 
 
 
