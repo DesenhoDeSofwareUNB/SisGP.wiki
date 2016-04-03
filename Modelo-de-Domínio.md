@@ -1,3 +1,13 @@
 #Modelo de Domínio
-
 ![Modelo de Domínio](https://github.com/joao-henrique/SisGP/blob/master/ImagensProjeto/Modelo%20de%20Dominio.png)
+
+##Introdução
+Esse documento tem por objetivo apresentar o modelo de domínio. A finalidade desse modelo é apresentar os produtos e eventos importantes para o domínio do negócio, detalhar uma entidade de negócio e comparar formalmente os resultados da modelagem de objeto com a visão dos envolvidos. [1]
+
+
+
+
+
+
+##Referências
+[1] **Detalhamento do Fluxo de Trabalho: Desenvolver um Modelo de Domínio**. Disponível em: <http://www.wthreex.com/rup/process/workflow/busmodel/wfs_dm.htm>. Acesso em 09 setembro 2015.
