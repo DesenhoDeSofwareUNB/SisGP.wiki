@@ -14,6 +14,12 @@ Esse domínio diz respeito ao usuário do sistema, agente que executa algumas at
 Grupo de usuários que são definidos pelo Administrador do projeto, eles são responsáveis pelo projeto que estão alocados.
 
 
+####2.3 - Projeto
+Esse domínio diz respeito à organização das atividades, com início e fim definidos, e sequência de atividades relacionadas, e uma equipe de gerência
+
+####2.4 - Portfólio
+Grupo de projetos pertecentes ao mesmo Administrador, que são pertencentes ao mesmo tipo definido pelo administrador
+
 
 
 
