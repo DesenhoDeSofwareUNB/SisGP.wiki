@@ -20,7 +20,8 @@ Esse domínio diz respeito à organização das atividades, com início e fim de
 ####2.4 - Portfólio
 Grupo de projetos pertecentes ao mesmo Administrador, que são pertencentes ao mesmo tipo definido pelo administrador
 
-
+####2.5 - Atividades
+Esse diz respeito ao grupo de ações que compoẽm um projeto,as atividades também possuem tempo definido e dentro de um projeto são sequências.
 
 
 ##Referências
