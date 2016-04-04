@@ -28,10 +28,26 @@
 
 
 
-###**Operação:** cadastrarUsuário(nome,emails,senha)
+
+
+###**Operação:** criarPortfólio(nome,descricao,projetos)
+
+**Referências cruzadas:** Caso de Uso: Manter Portfólio
+
+**Pré-condições:** Ter projetos vinculados ao seu perfil
+
+**Pós-condições:** Uma instâcia de portfólio terá vinculado um ou mais projetos
+
+
+
+
+
+###**Operação:** cadastrarUsuário(nome,email,senha)
 
 **Referências cruzadas:** Caso de Uso: Manter Usuário
 
 **Pré-condições:** 
 
 **Pós-condições:** Uma instância de Usuário foi criado.
+
+
