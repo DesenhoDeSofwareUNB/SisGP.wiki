@@ -1,2 +1,4 @@
 #Diagramas de Sequência
 
+###Cadastrar Usuário
+![](https://github.com/joao-henrique/SisGP/blob/master/ImagensProjeto/Diagramas%20de%20Sequencia/Cadastrar%20Usu%C3%A1rio%20.jpg)
