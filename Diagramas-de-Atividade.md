@@ -4,3 +4,6 @@
 
 ###1 - Criar Projeto
 ![](https://github.com/joao-henrique/SisGP/blob/master/ImagensProjeto/Diagrama%20de%20Atividade/DA%20-%20Criar%20Projeto.png)
+
+###2 - Criar Criar Atividades
+![](https://github.com/joao-henrique/SisGP/blob/master/ImagensProjeto/Diagrama%20de%20Atividade/DA%20-%20Criar%20Atividades.png)
