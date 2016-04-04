@@ -2,3 +2,30 @@
 ![](https://github.com/joao-henrique/SisGP/blob/master/ImagensProjeto/Contrato%20de%20Opera%C3%A7%C3%A3o%20.png)
 
 
+
+##Descrição 
+
+
+###**Operação:** criarProjeto(nome,descricao,dataInicio,dataFIm)
+
+**Referências cruzadas:** Caso de Uso: Manter Projeto
+
+**Pré-condições:** Está logado
+
+**Pós-condições:** Uma instância de projeto foi criada e vinculada ao usuário.
+
+
+
+
+
+###**Operação:** criarAtividade(nome,descricao,projeto,dataInicio,dataFIm)
+
+**Referências cruzadas:** Caso de Uso: Manter Atividade
+
+**Pré-condições:** Está logado, e selecionar uma instancia de projeto.
+
+**Pós-condições:** Uma instância de atividade foi vinculado ao projeto.
+
+
+
+
