@@ -51,3 +51,10 @@
 **Pós-condições:** Uma instância de Usuário foi criado.
 
 
+###**Operação:** logar(nome,email,senha)
+
+**Referências cruzadas:** Caso de Uso: Manter Login
+
+**Pré-condições:** 
+
+**Pós-condições:** Uma sessão é criada, essa sessão permite criar projetos,portfólios, e atividades
