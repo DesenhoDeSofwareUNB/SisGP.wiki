@@ -28,4 +28,10 @@
 
 
 
+###**Operação:** cadastrarUsuário(nome,emails,senha)
 
+**Referências cruzadas:** Caso de Uso: Manter Usuário
+
+**Pré-condições:** 
+
+**Pós-condições:** Uma instância de Usuário foi criado.
