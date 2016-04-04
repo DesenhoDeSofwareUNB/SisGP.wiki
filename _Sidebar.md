@@ -8,3 +8,4 @@
 
 
 ###Documentos de Design
+* [Especificação de Caso de Uso](https://github.com/joao-henrique/SisGP/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)
