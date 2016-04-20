@@ -41,7 +41,7 @@ O suporte à manutenção se encerrará ao final da implantação do sistema.
 ###7.                  Restrições de Design
 ######7.1               Linguengens
 O Software será desenvolvido em ruby on rails.
-######7.2               Framworks
+######7.2               Frameworks
 O Software contemplará o framework ionic.
 ###8.                  Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 Não se aplica.
