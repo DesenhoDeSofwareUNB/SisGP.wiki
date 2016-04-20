@@ -66,7 +66,8 @@ Não se aplica
 1- A aplicação terá comunicação direta com o banco de dados.
 
 # 11. Requisitos de Licenciamento
-1- A aplicação mostrará os desenvolvedores, porém não necessitará de licenciamento.
+A licença do projeto SGP era BSD 3-Clause, sendo assim do tipo permissiva, onde o software é livre e trabalhos derivados podem ser licenciados com outro tipo de licença sem permissão dos autores. Essa decisão foi tomada pelo grupo não chegar em um consenso de qual licença seria utilizada, sendo assim depois poderiam licenciar da forma que quiserem. 
+Sendo o SisGP um trabalho derivado do SGP, a licença escolhida pela equipe de Desenho de Software foi a AGPL v3, que é do tipo recíproca total, onde o software é livre, deve continuar sendo livre e trabalhos derivados devem obedecer o mesmo tipo de licença. 
 
 # 12. Observações Legais, de Direitos Autorais etc
 Não se aplica
