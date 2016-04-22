@@ -7,6 +7,7 @@
 * [Modelo de Domínio](https://github.com/joao-henrique/SisGP/wiki/Modelo-de-Dom%C3%ADnio)
 * [Documento de Caso de Uso](https://github.com/joao-henrique/SisGP/wiki/Documento-de-Casos-de-Uso)
 * [Contrato de Operação](https://github.com/joao-henrique/SisGP/wiki/Contratos-de-Opera%C3%A7%C3%A3o)
+* [Regras de Negócio](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Neg%C3%B3cio)
 
 
 ###Documentos de Projeto
