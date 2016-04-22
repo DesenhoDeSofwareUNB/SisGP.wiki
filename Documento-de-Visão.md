@@ -1,7 +1,9 @@
 Histórico de Revisão
-|*Data*|*Versão*|*Modificação*|*Autor*|
-|23/03/2016|1.0|Criação|Rafael|
-|21/04/2016|1.1|Refinamento|Rafael|
+
+| Data       | Versão | Modificação | Autor  |
+|------------|--------|-------------|--------|
+| 23/03/2016 | 1.0    | Criação     | Rafael |
+| 21/04/2016 | 1.1    | Refinamento | Rafael |
 
 ### 1. Introdução
 
