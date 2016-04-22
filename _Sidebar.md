@@ -1,15 +1,15 @@
 ###Documentos de Projeto
 * [Planejamento de Iteração](https://github.com/joao-henrique/SisGP/wiki/Planejamento-de-Itera%C3%A7%C3%A3o)
 
-###Documentos de Negócio
+###Documentos de Análise
 * [Documento de Visão](https://github.com/joao-henrique/SisGP/wiki/Documento-de-Vis%C3%A3o)
 * [Especificação Suplementar](https://github.com/joao-henrique/SisGP/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 * [Modelo de Domínio](https://github.com/joao-henrique/SisGP/wiki/Modelo-de-Dom%C3%ADnio)
-
-
-###Documentos de Design
-* [Documento de Arquitetura](https://github.com/joao-henrique/SisGP/wiki/Documento-de-Arquitetura)
-* [Contrato de Operação](https://github.com/joao-henrique/SisGP/wiki/Contratos-de-Opera%C3%A7%C3%A3o)
-* [Diagrama de Atividade](https://github.com/joao-henrique/SisGP/wiki/Diagramas-de-Atividade)
 * [Documento de Caso de Uso](https://github.com/joao-henrique/SisGP/wiki/Documento-de-Casos-de-Uso)
+* [Contrato de Operação](https://github.com/joao-henrique/SisGP/wiki/Contratos-de-Opera%C3%A7%C3%A3o)
+
+
+###Documentos de Projeto
+* [Documento de Arquitetura](https://github.com/joao-henrique/SisGP/wiki/Documento-de-Arquitetura)
+* [Diagrama de Atividade](https://github.com/joao-henrique/SisGP/wiki/Diagramas-de-Atividade)
 * [Diagrama de Sequência](https://github.com/joao-henrique/SisGP/wiki/Diagrama-de-Sequ%C3%AAncia)
