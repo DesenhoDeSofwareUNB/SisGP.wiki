@@ -1,5 +1,5 @@
 #Modelo de Domínio
-![Modelo de Domínio](https://github.com/joao-henrique/SisGP/blob/master/ImagensProjeto/Modelo%20de%20Dominio.png)
+![Modelo de Domínio]SisGP/ImagensProjeto/Modelo de Dominio 2.png)
 
 ##1 - Introdução
 Esse documento tem por objetivo apresentar o modelo de domínio. A finalidade desse modelo é apresentar os produtos e eventos importantes para o domínio do negócio, detalhar uma entidade de negócio e comparar formalmente os resultados da modelagem de objeto com a visão dos envolvidos. [1]
