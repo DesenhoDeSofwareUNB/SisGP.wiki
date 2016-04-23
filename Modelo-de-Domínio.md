@@ -9,8 +9,8 @@ Nessa seção vamos apresentar or domínios, suas relações.
 ####2.1 - Usuário
 Esse domínio diz respeito ao usuário do sistema, agente que executa algumas atividades iniciais do sistema.
 
-####2.2 - Equipe 
-Grupo de usuários que são definidos pelo Administrador do projeto, eles são responsáveis pelo projeto que estão alocados.
+####2.2 - Processo 
+Este domínio diz respeito aos ao conjunto de atividades formadoras de um processo, tendo ele início e fim definidos, podendo ou não ser relacionado à um projeto.
 
 
 ####2.3 - Projeto
@@ -22,8 +22,12 @@ Grupo de projetos pertecentes ao mesmo Administrador, que são pertencentes ao m
 ####2.5 - Atividades
 Esse diz respeito ao grupo de ações que compoẽm um projeto,as atividades também possuem tempo definido e dentro de um projeto são sequências.
 
-####2.6 - Data de Início & Data de Fim
-Domínios que são associados e definem o espaço de tempo do projeto, e para cada atividade do projeto.
+####2.6 - Comentários
+Domínios referentes à feedbacks dados a uma determinada atividade.
+
+####2.7 - Anexos
+Domínios referentes ao upload de arquivos em uma determinada atividade.
+
 
 ##Referências
 [1] **Detalhamento do Fluxo de Trabalho: Desenvolver um Modelo de Domínio**. Disponível em: <http://www.wthreex.com/rup/process/workflow/busmodel/wfs_dm.htm>. Acesso em 09 setembro 2015.
