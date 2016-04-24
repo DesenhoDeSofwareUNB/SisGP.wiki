@@ -57,7 +57,7 @@ O SisGP apresenta três camadas de aplicação que são desenvolvidas com essa a
 O SisGP é uma aplicações web, portanto necessita estar posicionado em um servidor que possa responder as requisições de outras máquinas no acesso ao software. Portanto obedecerá a regra cliente/servidor, além disso o servidor participa estabelecendo a comunicação com uma base de dados. Essa comunicação é feita através da linguagem SQL, que já é um padrão de uso da equipe durante desenvolvimentos e o padrão escolhido na definição arquitetural.
 
 
-###7. Visão de Implementação
+###7. Visão de Implementação(Diagrama de Classe)
 
 ![](https://github.com/joao-henrique/SisGP/blob/master/ImagensProjeto/Diagrama%20de%20Classe.png)
 
