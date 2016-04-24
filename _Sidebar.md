@@ -1,5 +1,5 @@
 ###Contexto
-*[Contexto SisGP] (https://github.com/joao-henrique/SisGP/wiki/Contexto)
+* [Contexto SisGP](https://github.com/joao-henrique/SisGP/wiki/Contexto)
 
 ###Documentos de Projeto
 * [Planejamento de Iteração](https://github.com/joao-henrique/SisGP/wiki/Planejamento-de-Itera%C3%A7%C3%A3o)
