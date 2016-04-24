@@ -8,6 +8,7 @@
 * [Documento de Caso de Uso](https://github.com/joao-henrique/SisGP/wiki/Documento-de-Casos-de-Uso)
 * [Contrato de Operação](https://github.com/joao-henrique/SisGP/wiki/Contratos-de-Opera%C3%A7%C3%A3o)
 * [Regras de Negócio](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Neg%C3%B3cio)
+* [Glossário](https://github.com/joao-henrique/SisGP/wiki/Gloss%C3%A1rio)
 
 
 ###Documentos de Projeto
