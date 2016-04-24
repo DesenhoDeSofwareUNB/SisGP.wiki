@@ -1,9 +1,6 @@
 ###Contexto
 * [Contexto SisGP](https://github.com/joao-henrique/SisGP/wiki/Contexto)
 
-###Documentos de Projeto
-* [Planejamento de Iteração](https://github.com/joao-henrique/SisGP/wiki/Planejamento-de-Itera%C3%A7%C3%A3o)
-
 ###Documentos de Análise
 * [Documento de Visão](https://github.com/joao-henrique/SisGP/wiki/Documento-de-Vis%C3%A3o)
 * [Especificação Suplementar](https://github.com/joao-henrique/SisGP/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
@@ -12,6 +9,7 @@
 * [Contrato de Operação](https://github.com/joao-henrique/SisGP/wiki/Contratos-de-Opera%C3%A7%C3%A3o)
 * [Regras de Negócio](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Neg%C3%B3cio)
 * [Glossário](https://github.com/joao-henrique/SisGP/wiki/Gloss%C3%A1rio)
+* [Planejamento de Iteração](https://github.com/joao-henrique/SisGP/wiki/Planejamento-de-Itera%C3%A7%C3%A3o)
 
 
 ###Documentos de Projeto
