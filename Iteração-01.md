@@ -35,7 +35,7 @@ Nessa seção estão descritos os recursos humanos a serem utilizados nessa iter
 **Anna Larissa** - Desenvolvedor, Gerente de Configuração, Gerente de projeto.
 
 ## 4. Casos de Uso
-O caso de uso a ser desenvolvido nessa iteração é o Manter Perfil.
+O caso de uso a ser desenvolvido nessa iteração é o Manter Projeto.
 
 ## 5. Critérios de Avaliação
 Para considerar a iteração completa, os seguintes critérios devem ser cumpridos:
