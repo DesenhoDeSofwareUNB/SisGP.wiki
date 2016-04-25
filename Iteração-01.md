@@ -50,5 +50,13 @@ Para considerar a iteração completa, os seguintes critérios devem ser cumprid
 Para a próxima iteração, as atividades a serem realizadas são:
 
 * Refinar os documentos já desenvolvidos.
+* Definir os casos de uso
 
-*Definir
+## 7. Referências
+[1] **Diretrizes: Regras de Negócio**. Disponível em: <http://www.wthreex.com/rup/process/modguide/md_brule.htm>. Acesso em 07 setembro 2015.
+
+[2] **Detalhamento do Fluxo de Trabalho: Desenvolver um modelo de domínio**. Disponível em: http://www.wthreex.com/rup/process/workflow/busmodel/wfs_dm.htm>. Acesso em 07 setembro 2015.
+
+[3] **Diretrizes: Diagrama de Classe**. Disponívem em: <http://www.wthreex.com/rup/process/modguide/md_clsdm.htm>. Acesso em 07 setembro 2015.
+
+[4] **Diretrizes: Diagrama de Sequência**. Disponível em: <http://www.wthreex.com/rup/process/modguide/md_seqdm.htm>. Acesso em 07 setembro 2015.
