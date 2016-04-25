@@ -16,10 +16,7 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 
 * **Implementação do caso de uso manter projeto:** O caso de uso manter projeto consiste no cadastro, exclusão, e alteração de um projeto no sistema.
 
-### 2.2 Cronograma
-
-
-### 2.3 Gráfico de Gantt
+### 2.2 Gráfico de Gantt e Cronograma
 ![Iteração 01](https://github.com/joao-henrique/SisGP/blob/master/ImagensProjeto/Plano%20de%20Itera%C3%A7%C3%A3o/Itera%C3%A7%C3%A3o01.png)
 
 
