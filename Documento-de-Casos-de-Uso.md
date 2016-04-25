@@ -1,4 +1,4 @@
-![](https://github.com/joao-henrique/SisGP/blob/master/ImagensProjeto/Caso%20de%20Uso%20.png)
+![](https://github.com/joao-henrique/SisGP/blob/master/ImagensProjeto/Caso%20de%20Uso.png)
 
 
 #1. Manter Projeto
