@@ -132,9 +132,9 @@ confirmar ou negar;
 
 6 - O caso de uso é encerrado.
 
-##1.3. Fluxos de Exceção
+##2.3. Fluxos de Exceção
 
-###1.3.1 Mensagem de Erro
+###2.3.1 Mensagem de Erro
 
 1 - Se algum campo não for preenchido de acordo com as regras de negócio, caso haja algum erro na autenticação relacionado aos dados informados;
 		
@@ -142,23 +142,23 @@ confirmar ou negar;
 
 3- O fluxo retorna aonde parou.
 
-##1.4. Condições Prévias
+##2.4. Condições Prévias
 
-###1.4.1 Estar Logado
+###2.4.1 Estar Logado
 
 É necessário que o ator esteja logado.
 
-###1.4.2 Ser Dono do Processo
+###2.4.2 Ser Dono do Processo
 
 É necessário que o ator seja um dono do processo para realizar sua edição.
  
-##1.5. Condições Posteriores
+##2.5. Condições Posteriores
 
-###1.5.1 Mensagem de Sucesso
+###2.5.1 Mensagem de Sucesso
 
 Mensagem informando que a intenção foi realizada com sucesso
 
-##1.6. Observações
+##2.6. Observações
 
 O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
 
@@ -333,137 +333,6 @@ Mensagem informando que a intenção foi realizada com sucesso.
 
 O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
 
-
-#7. Adicionar Usuários
-
-##7.1 Breve Descrição
-
-Este caso tem como objetivo adicionar usuários à um determinado projeto.
-
-##7.2. Fluxo de Eventos
-###7.2.1 Fluxo Básico
-
-1 - O Administrador seleciona o projeto desejado.
-
-2 - O Sistema mostra o processo referente ao projeto.
-
-3 - O Usuário seleciona a opção "Adicionar Usuários".
-
-4 - O Usuário seleciona os usuários desejados.
-
-5 - O usuário selecionar a opção "Concluir". 
-
-6 - O sistema processa as informações.
-
-7 - O Sistema gera uma mensagem se sucesso.
-
-8 - O sistema retorna à tela da processo com os usuários adicionados.
-
-9 - O sistema envia um e-mail aos usuários que foram adicionados ao projeto.
- 
-10 - O caso de uso é encerrado
-
-###7.2.2 Fluxos Alternativos
-
-####7.2.2.1 Deletar Usuários
-
-1 - A partir do passo 1 do fluxo básico, o usuário seleciona o usuário desejado.
-
-2 - O sistema exibe as opção de "Deletar"
-
-3 - O sistema exibe uma mensagem perguntando se o usuário têm certeza do que esta fazendo com opções de 
-confirmar ou negar;
-
-4 - O usuário confirma a exclusão do usuário;
-
-5 - O caso de uso é encerrado.
-
-##7.3. Fluxos de Exceção
-
-###7.3.1 Cancelamento de Deleção
-
-1 - No passo 3 do fluxo alternativo "Deletar Usuário", o administrador cancela a deleção do mesmo.
-		
-2 - O sistema informa ao administrador que o usuário não pode ser deletado.
-
-3- O fluxo retorna ao passo 2 do fluxo alternativo "Deletar Usuário".
-
-##7.4. Condições Prévias
-
-###7.4.1 Somente Administradores podem adicionar usuários.
-
-É necessário ser um administrador para adicionar usuários à projetos.
- 
-###7.4.2 Somente Administradores podem deletar usuários.
-
-É necessário ser um administrador para deletar usuários de projetos.
-
-##7.5. Condições Posteriores
-
-###7.5.1 Mensagem de Sucesso
-
-Mensagem informando que a intenção foi realizada com sucesso.
-
-##7.6. Observações
-
-O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
-
-#8. Visualizar Cronograma
-
-##8.1 Breve Descrição
-
-Este caso de uso tem como objetivo permitir que o usuário visualize o cronograma referente à uma projeto.
-
-##8.2. Fluxo de Eventos
-###8.2.1 Fluxo Básico
-
-1 - O Usuário seleciona o projeto desejado.
-
-2 - O Sistema mostra o processo referente ao projeto.
-
-3 - O Usuário seleciona a opção "Cronograma".
-
-4 - O Sistema gera a tela de cronograma com as datas já estipuladas.
- 
-5 - O caso de uso é encerrado
-
-###8.2.2 Fluxos Alternativos
-
-####8.2.2.1 Alterar Data de Cronograma
-
-1 - A partir do passo 3 do fluxo alternativo "Editar Atividade" do caso de uso "Manter Atividade", o usuário seleciona a edição desejada.
-
-2 - O sistema exibe as opção de edição.
-
-3 - O usuário efetua as edições desejadas e seleciona a opção "Enviar".
-
-4 - O sistema processa as informações;
-
-5 - O Sistema retorna a tela do processo com as datas alteradas.
-
-6 - O caso de uso é encerrado.
-
-##8.3. Fluxos de Exceção
-
-Não há.
-
-##8.4. Condições Prévias
-
-###8.4.1 É necessário haver projetos previamente cadastrados.
-
-É necessário que haja processos previamente cadastrados para que seja possível visualizar o respectivo cronograma.
-
-##8.5. Condições Posteriores
-
-###8.5.1 Mensagem de Sucesso
-
-Mensagem informando que a intenção foi realizada com sucesso.
-
-##8.6. Observações
-
-O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
-
-
 #9. Gerar Cronograma Pessoal
 
 ##9.1 Breve Descrição
@@ -534,166 +403,3 @@ Não há.
 ##10.5. Condições Posteriores
 
 ##10.6. Observações
-
-#11. Fazer Upload de Arquivos
-
-##11.1 Breve Descrição
-
-Este caso de uso permite ao usuário fazer uploads de arquivos em atividades já existentes.
-
-##11.2. Fluxo de Eventos
-###11.2.1 Fluxo Básico
-
-1 - O Usuário seleciona o projeto desejado;
-
-2 - O Usuário seleciona a atividade do processo que deseja anexar arquivo;
-
-3 - O Sistema mostra uma caixa de Upload de Arquivos;
-
-4 - O usuário seleciona o arquivo que deseja anexar;
-
-5 - O usuário seleciona a opção "Anexar";
-
-6 - O Usuário selecionar a opção "Salvar";
-
-7 - O sistema processa as informações;
-
-8 - O sistema retorna para a tela de processos com o anexo inserido à atividade;
-
-9 - O caso de uso se encerra;
-
-###11.2.2 Fluxos Alternativos
-
-Não há
-
-##11.3. Fluxos de Exceção
-
-###11.3.1 Tamanho ultrapassado
-
-1 - O sistema retornará uma mensagem de erro notificando que o tamanho do arquivo nao foi suportado. 
-
-##11.4. Condições Prévias
-
-###11.4.1 Estar Logado
-
-É necessário que o ator esteja logado.
-
-###11.4.2 Ser Usuário do Projeto
-
-É necessário que o usuário seja participantes do projeto à qual a atividade pertence. 
-
-##11.5. Condições Posteriores
-
-###11.5.1 Mensagem de Sucesso
-
-Mensagem informando que a intenção foi realizada com sucesso
-
-#12. Finalizar Atividade
-##12.1 Breve Descrição
-
-Este caso de uso permite ao administrador finalizar a atividade que for concluída.
-
-##12.2. Fluxo de Eventos
-###12.2.1 Fluxo Básico
-
-1 - O administrador seleciona o projeto desejado; 
-
-2 - O administrador seleciona a atividade desejada; 
-
-3 - O administrador seleciona a opção "Finalizar";
-
-4 - O sistema envia uma mensagem de confirmação, com as opções de confirmar ou recusar a operação;
-
-5 - O administrador seleciona a opção de confirmar;
-
-6 - O sistema finaliza a atividade do processo;
-
-7 - O sistema envia uma mensagem de confirmação de finalização de atividade;
-
-8 - O caso de uso é encerrado.
-
-###12.2.2 Fluxos Alternativos
-
-####12.2.2.1 Negação da Mensagem de Confirmação 
-
-1 - A partir do passo 4 do fluxo básico, o administrador selecionar a opção de "Não Finalizar";
-
-2 - O sistema aborta o caso de uso;
-
-3 - O caso de uso se encerra;
-
-##12.3. Fluxos de Exceção
-
-###12.3.1 Mensagem de Erro
-
-1 - Se a atividade não puder ser finalizada, o sistema enviará uma mensagem de erro;
-		
-2 -O sistema informa o erro ao ator. 
-
-3- O fluxo retorna ao passo 2 do fluxo básico.
-
-##12.4. Condições Prévias
-
-###12.4.1 Estar Logado
-
-É necessário que o ator esteja logado.
-
-###12.4.2 Ser Administrador do Projeto
-
-É necessário que o ator seja administrador do projeto.
- 
-##12.5. Condições Posteriores
-
-###12.5.1 Mensagem de Sucesso
-
-Mensagem informando que a intenção foi realizada com sucesso
-
-##12.6. Observações
-
-O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
-
-#13. Visualizar Cronograma Geral de Portfólio
-##13.1 Breve Descrição
-
-Este caso de uso permite que o administrador visualize o cronograma geral do portfólio selecionado, com todas as datas, de todos os projetos pertencentes a ele.
-
-##13.2. Fluxo de Eventos
-###13.2.1 Fluxo Básico
-
-1 - O administrador seleciona o portfólio desejado; 
-
-2 - O administrador seleciona a opção "Cronograma de Portfólio"; 
-
-3 - O sistema disponibiliza uma tela com o cronograma do portfólio;
-
-4 - O caso de uso é encerrado.
-
-###13.2.2 Fluxos Alternativos
-
-Não há.
-
-##13.3. Fluxos de Exceção
-
-Não há.
-
-##13.4. Condições Prévias
-
-###13.4.1 Estar Logado
-
-É necessário que o ator esteja logado.
-
-###13.4.2 Ser Administrador do Portfólio 
-
-É necessário que o ator seja administrador do portfólio.
-
-###13.4.3 Ter pelo menos um projeto cadastrado
-
-É necessário que haja pelo menos um projeto previamente cadastrado dentro do portfólio.
- 
-##13.5. Condições Posteriores
-
-Não há.
-
-##13.6. Observações
-
-O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
