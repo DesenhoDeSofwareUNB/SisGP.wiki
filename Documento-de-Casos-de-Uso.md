@@ -79,11 +79,11 @@ Este caso de uso permite ao dono manter processos dentro da aplicação, sendo a
 ##2.2. Fluxo de Eventos
 ###2.2.1 Fluxo Básico
 
-1 - O dono seleciona a opção de criar processo; 
+1 - O usuário seleciona a opção de criar processo; 
 
-2 - O dono preenche os campos necessários para o cadastro de acordo com a [RN10](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Negócio); 
+2 - O usuário preenche os campos necessários para o cadastro de acordo com a [RN10](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Negócio); 
 
-3 - O dono submete o processo;
+3 - O usuário submete o processo;
 
 4 - O sistema exibe uma mensagem de confirmação;
 
@@ -105,9 +105,9 @@ Este caso de uso permite ao dono manter processos dentro da aplicação, sendo a
 
 ####2.2.2.2 Deletar Processo
 
-1 - O usuário seleciona o processo que deseja excluir;
+1 - O dono seleciona o processo que deseja excluir;
 
-2 - O usuário precisa ser identificado como dono do processo de acordo com a [RN06](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Negócio)
+2 - O dono precisa ser identificado como dono do processo de acordo com a [RN06](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Negócio)
 
 3 - O dono seleciona a opção de deleção;
 
@@ -281,13 +281,13 @@ Este caso tem como objetivo criar portfólios a partir de projetos criados.
 ##6.2. Fluxo de Eventos
 ###6.2.1 Fluxo Básico
 
-1 - O Administrador seleciona a opção "Criar Portfólios" 
+1 - O usuário seleciona a opção "Criar Portfólios" 
 
 2 - O Sistema mostra os projetos criados por este Administrador.
 
-3 - O Administrador seleciona os projetos desejados
+3 - O usuário seleciona os projetos desejados
 
-4 - O Administrador seleciona a opção "Adicionar". 
+4 - O usuário seleciona a opção "Adicionar". 
 
 5 - O sistema processa as informações. 
 
@@ -299,13 +299,13 @@ Este caso tem como objetivo criar portfólios a partir de projetos criados.
 
 ###6.2.2.1 Editar Portfólios
 
-1 - O administrador seleciona o potfólio desejado.
+1 - O dono seleciona o potfólio desejado.
 
 2 - O sistema exibe as opções de edição que o portfólio possui;
 
-3 - O administrador efetua a edição desejada;
+3 - O dono efetua a edição desejada;
 
-4 - O administrador envia o formulário;
+4 - O dono envia o formulário;
 
 5 - O sistema informa que a edição foi realizada com sucesso;
 
@@ -313,16 +313,16 @@ Este caso tem como objetivo criar portfólios a partir de projetos criados.
 
 ####6.2.2.2 Deletar Portfólios
 
-1. O ator seleciona o portfólio desejado.
+1. O dono seleciona o portfólio desejado.
 
 2 - O sistema exibe as opções de edição que o portfólio possui;
 
-3 - O ator seleciona a opção "Deletar".
+3 - O dono seleciona a opção "Deletar".
 
 4 - O sistema exibe uma mensagem perguntando se o usuário têm certeza do que esta fazendo com opções de 
 confirmar ou negar;
 
-5 - O administrador confirma a exclusão do portfólio;
+5 - O dono confirma a exclusão do portfólio;
 
 6 - O caso de uso é encerrado.
 
@@ -330,9 +330,9 @@ confirmar ou negar;
 
 ###6.3.1 Cancelamento de Deleção
 
-1 - No passo 4 do fluxo alternativo "Deletar Portfólio", o administrador cancela a deleção do portfólio.
+1 - No passo 4 do fluxo alternativo "Deletar Portfólio", o dono cancela a deleção do portfólio.
 		
-2 - O sistema informa ao administrador que o portfólio não pode ser deletado.
+2 - O sistema informa ao dono que o portfólio não pode ser deletado.
 
 3- O fluxo retorna ao passo 2 do fluxo alternativo "Deletar Portfólio".
 
