@@ -315,7 +315,7 @@ Mensagem informando que a intenção foi realizada com sucesso.
 
 O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
 
-#7. Manter Feedback de Atividade
+#7. Manter Feedback
 
 ##7.1 Breve Descrição
 
@@ -344,7 +344,7 @@ Este caso tem como objetivo criar feedbacks a partir de atividades criadas por o
 
 ###7.2.2 Fluxos Alternativos
 
-###7.2.2.1 Editar Feedbacks de atividades
+###7.2.2.1 Editar Feedback
 
 1 - A partir do passo 3 do fluxo básico, o usuário seleciona o feedback desejado.
 
@@ -358,7 +358,7 @@ Este caso tem como objetivo criar feedbacks a partir de atividades criadas por o
 
 6 - O caso de uso é encerrado. 
 
-####7.2.2.2 Deletar Feedbacks
+####7.2.2.2 Deletar Feedback
 
 1 - A partir do passo 3 do fluxo básico, o usuário seleciona o feedback desejado.
 
@@ -478,5 +478,50 @@ Não há.
 
 Não há.
 
+#10. Visualizar Atividade
 
+##10.1 Breve Descrição
+
+Este caso de uso permite ao usuário participante de um projeto visualizar uma determinada atividade referente ao mesmo.
+
+##10.2. Fluxo de Eventos
+###10.2.1 Fluxo Básico
+
+1 - O usuário estando no processo ao qual deseja uma atividade seleciona para visualizar todas as atividades;
+
+2 - O sistema retorna uma lista de atividades;
+
+3 - O usuário seleciona a atividade ao qual deseja visualizar;
+
+4 - O sistema retorna a atividade mostrando todas as suas informações e feedbacks.
+
+5 - O caso de uso é encerrado
+
+###10.2.2 Fluxos Alternativos
+
+Não há.
+
+##10.3. Fluxos de Exceção
+
+Não há.
+
+##10.4. Condições Prévias
+
+###10.4.1 Existencia de processo
+
+É necessário que pelo menos um processo e uma atividade dentro do processo exista para que o usuário possa seleciona-la.
+
+##10.5. Condições Posteriores
+
+Não há.
+
+##10.6. Observações
+
+Não há.
+
+##10.7. Pontos de extensão
+
+###10.7.1 Realizar feedback
+
+O caso de uso 7. Manter Feedback é um extensão do caso de uso.
 
