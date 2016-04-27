@@ -566,4 +566,6 @@ Não há.
 
 O caso de uso 7. Manter Feedback é um extensão do caso de uso.
 
+***
+
 ** Para a realização de todos os casos de uso o usuário precisa estar logado no sistema
