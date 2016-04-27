@@ -162,6 +162,90 @@ Mensagem informando que a intenção foi realizada com sucesso
 
 O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
 
+#3. Criar Atividade
+
+##3.1 Breve Descrição
+
+Este caso de uso permite ao dono de um projeto criar uma atividade referente ao mesmo.
+
+##3.2. Fluxo de Eventos
+###3.2.1 Fluxo Básico
+
+1 - O dono inicia o processo de criação estando no processo onde deseja criar a atividade.
+
+2 - O dono seleciona a opção de criar uma atividade;
+
+3 - O sistema pede as informações das atividades de acordo com a [RN4](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Negócio) e a [RN10](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Negócio) ** Criar uma RNX com os campos de criação de atividades.
+
+4 - O dono preenche as informações desejadas.
+
+5 - O sistema cira a atividade.
+
+6 - O caso de uso é encerrado
+
+###3.2.2 Fluxos Alternativos
+
+Não há.
+
+##3.3. Fluxos de Exceção
+
+Não há.
+
+##3.4. Condições Prévias
+
+###3.4.1 Existencia de processo
+
+No mínimo um processo deve existir para que o dono possa visualizar-lo e criar a atividade para o mesmo.
+
+##3.5. Condições Posteriores
+
+###3.5.1 Mensagem de Sucesso
+
+Mensagem informando que a intenção foi realizada com sucesso.
+
+#4. Editar Atividade
+
+##4.1 Breve Descrição
+
+Este caso de uso permite ao dono ou um usuário designado para a atividade a editar a mesma de acordo com as suas devidas permissões.
+
+##4.2. Fluxo de Eventos
+###4.2.1 Fluxo Básico
+
+1 - O usuário visualiza a atividade a qual deseja editar.
+
+2 - O usuário seleciona a opção de editar a atividade.
+
+3 - O sistema retorna as opções de edição.
+
+4 - O usuário edita as informações da atividade de acordo com a [RN4](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Negócio) e a [RN5](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Negócio)
+
+5 - O sistema pergunta se o usuário tem certeza da edição.
+
+4 - O usuário confirma a edição.
+
+6 - O caso de uso é encerrado
+
+###4.2.2 Fluxos Alternativos
+
+Não há.
+
+##4.3. Fluxos de Exceção
+
+Não há.
+
+##4.4. Condições Prévias
+
+###4.4.1 Existencia de atividade
+
+Uma atividade precisa existir para ser editada.
+
+##4.5. Condições Posteriores
+
+###4.5.1 Mensagem de Sucesso
+
+Mensagem informando que a intenção foi realizada com sucesso.
+
 #5. Manter Portfólio
 
 ##5.1 Breve Descrição
