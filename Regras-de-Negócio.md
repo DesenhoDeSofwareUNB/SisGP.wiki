@@ -13,5 +13,3 @@
 | RN11 | O cronograma a ser gerado, deve ser apresentado em forma de calendário                                                | Baixa                                                                   | =     |
 | RN12 | Apenas colaborará com as atividades, quem o dono permitir                                                             | Baixa                                                                   | =     |
 | RN13 | A edição de uma atividade incluirá além dos campos de criação a opção de adicionar um arquivo                                                            | Baixa                                                                   | =     |
-
-You can now import Markdown table code directly using File/Paste table data... dialog. 
