@@ -5,7 +5,7 @@
 
 ##1.1 Breve Descrição
 
-Este caso de uso permite ao administrador manter projetos dentro da aplicação, sendo assim possível criar, editar, visualizar e excluir um projeto de sua autoria.
+Este caso de uso permite ao dono manter projetos dentro da aplicação, sendo assim possível criar, editar, visualizar e excluir um projeto de sua autoria.
 
 ##1.2. Fluxo de Eventos
 ###1.2.1 Fluxo Básico
@@ -85,205 +85,80 @@ Mensagem informando que a intenção foi realizada com sucesso
 
 O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
 
-#2. Manter Atividade
+#2. Manter Processo
 ##2.1 Breve Descrição
 
-Este caso de uso permite ao administrador manter atividades dentro da aplicação, podendo criar, editar, visualizar e excluir uma atividade.
+Este caso de uso permite ao dono manter processos dentro da aplicação, sendo assim possível criar, editar, visualizar e excluir um processo de sua autoria.
 
-##2.2 Fluxo de Eventos
+##2.2. Fluxo de Eventos
 ###2.2.1 Fluxo Básico
 
-1 - O administrador seleciona o projeto desejado.
+1 - O dono seleciona a opção de criar processo; 
 
-2 - O administrador seleciona a opção de criar atividade; 
+2 - O dono preenche os campos necessários para o cadastro de acordo com a [RN10](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Negócio); 
 
-3 - O administrador preenche os campos necessários para o cadastro; 
+3 - O dono submete o processo;
 
-4 - O administrador submete a atividade;
+4 - O sistema exibe uma mensagem de confirmação;
 
-5 - O sistema exibe uma mensagem de confirmação;
+5 - O caso de uso é encerrado.
 
-6 - O caso de uso é encerrado.
+###2.2.2 Fluxos Alternativos
 
-###2.2.2  Fluxos Alternativos
+####2.2.2.1 Editar Processo
 
-####2.2.2.1 Editar atividade
+1 - O dono seleciona um processo e escolhe a opção editar projeto.
 
-1 - No passo 1 do fluxo básico, o administrador seleciona a atividade desejada .
+4 - O sistema apresenta um formulário com informações a serem preenchidas para edição do processo em questão;
 
-2 - Estende o caso de uso "Visualizar Processo";
+5 - O dono preenche todas as informações necessárias referente a [RNX](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Negócio) e a [RN10](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Negócio); ***Criar uma regra de negócio X falando que o dono pode atribuir outros donos para portfólio, projeto e processo.
 
-3 - O sistema exibe as opções de edição que a atividade possui;
+6 - O sistema informa que a edição foi realizada com sucesso;
 
-4 - O administrador efetua a edição desejada;
+7 - O caso de uso é encerrado. 
 
-5 - O sistema apresenta um formulário com informações a serem preenchidas para edição de uma atividade;
+####2.2.2.2 Deletar Processo
 
-6 - O administrador preenche todas as informações necessárias e submete o formulário;
+1 - O usuário seleciona o processo que deseja excluir;
 
-7 - O sistema informa que a edição foi realizada com sucesso;
+2 - O usuário precisa ser identificado como dono do processo de acordo com a [RN06](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Negócio)
 
-8 - O caso de uso é encerrado. 
+3 - O dono seleciona a opção de deleção;
 
-####2.2.2.2 Deletar atividade
-
-1 - No passo 3 do Fluxo Alterntivo 1 (FA1), o administrador seleciona a opção de deleção de atividades;
-
-2 - O sistema exibe as atividades que podem ser excluídas;
-
-3 - O administrador informa a atividade que deseja excluir;
-
-4 - O sistema exibe uma mensagem perguntando se o usuário têm certeza do que esta fazendo com opções de 
+4 - O sistema exibe uma mensagem perguntando se o dono têm certeza do que esta fazendo com opções de 
 confirmar ou negar;
 
-5 - O administrador confirma a exclusão da atividade;
+5 - O dono confirma a exclusão do processo;
 
 6 - O caso de uso é encerrado.
 
-##2.3.  Fluxo de Exceção
+##1.3. Fluxos de Exceção
 
-###2.3.1 Mensagem de Erro
+###1.3.1 Mensagem de Erro
 
-1. Se algum campo não for preenchido de acordo com as regras de negócio, no passo 3 do Fluxo Básico, caso haja algum erro na autenticação relacionado aos dados informados;
-
-2 -O sistema informa o erro ao ator. 
-
-3- O fluxo retorna ao passo 2 do fluxo básico.
-
-##2.4. Condições Prévias
-
-###2.4.1. Estar  Logado
-
-O ator deve estar logado.
-
-###2.4.2 Ser Administrador
-
-O ator deve ser um Administrador.
-
-##2.5. Condições Posteriores
-
-###2.5.1 Mensagem de Sucesso
-
-Mensagem informando que a intenção foi realizada com sucesso.
-
-##2.6. Observações
-
-O administrador pode cancelar sua ação a qualquer momento finalizando o caso de uso.
-
-#3. Visualizar Processo
-##3.1 Breve Descrição
-
-Este caso define a permissão de que o usuário do tipo funcionário deve conseguir visualizar o processo por inteiro em forma de um fluxograma, facilitando assim o entendimento e dando uma visão geral do processo. 
-
-##3.2 Fluxo de Eventos
-###3.2.1 Fluxo Básico
-
-1 - O funcionário seleciona o projeto desejado; 
-
-2 - O sistema exibe os detalhes do processo que ele visualizou;
-
-3 - O sistema exibe as atividades do processo;
-
-4 - O caso de uso é encerrado. 
-
-###3.2.2  Fluxos Alternativos
-
-####3.2.2.1 Exibir atividade
-
-1 - No passo 3 do fluxo básico o usuário seleciona uma atividade a ser exibida.
-
-2 - O sistema mostra as informações referentes à atividade.
-
-3 - O caso de uso é encerrado.
-
-##3.3.  Fluxo de Exceção
-
-Não há.
-
-##3.4. Condições Prévias
-
-###3.4.1. Estar  Logado
-
-O ator deve estar logado.
-
-###3.4.2 Ser Usuário
-
-O ator deve ser um Usuário.
-
-###3.4.3 Haver Projetos Cadastrados
-
-Deve haver projetos previamente cadastrados.
-
-##3.5. Condições Posteriores
-
-Não há
-
-#4. Manter Login
-
-##4.1 Breve Descrição
-
-Este caso tem como objetivo validar o login e a senha do ator.
-
-##4.2. Fluxo de Eventos
-###4.2.1 Fluxo Básico
-
-1. O sistema disponibiliza tela para o ator informar os dados do login.
-
-2. O ator informa os dados de entrada.
-
-3. O ator seleciona a opção “Entrar”.
-
-4. O sistema valida os dados informados. 
-
-5. O sistema processa as informações do ator. 
-
-6. O sistema exibe a tela inicial do sistema.
-
-7. O caso de uso é encerrado
-
-###4.2.2 Fluxos Alternativos
-
-####4.2.2.1 Esqueceu senha
-
-1. O ator seleciona a opção “Clique Aqui”.
-
-2. O sistema disponibiliza tela para o ator informar os dados para recuperar senha.
-
-3. O ator informa os dados de entrada.
-
-4. O ator seleciona a opção “Enviar”.
-
-5. O sistema envia e-mail para o usuário com a nova senha.
-
-6. O sistema exibe mensagem de confirmação do envio.
-
-7. O caso de uso é encerrado.
-
-##4.3. Fluxos de Exceção
-
-###4.3.1 Mensagem de Erro
-
-1. Se algum campo não for preenchido de acordo com as regras de negócio, no passo 3 do Fluxo Básico, caso haja algum erro na autenticação relacionado aos dados informados;
+1 - Se algum campo não for preenchido de acordo com as regras de negócio, caso haja algum erro na autenticação relacionado aos dados informados;
 		
 2 -O sistema informa o erro ao ator. 
 
-3- O fluxo retorna ao passo 2 do fluxo básico.
+3- O fluxo retorna aonde parou.
 
-##4.4. Condições Prévias
+##1.4. Condições Prévias
 
-Não há.
+###1.4.1 Estar Logado
+
+É necessário que o ator esteja logado.
+
+###1.4.2 Ser Dono do Processo
+
+É necessário que o ator seja um dono do processo para realizar sua edição.
  
-##4.5. Condições Posteriores
+##1.5. Condições Posteriores
 
-###4.5.1 Mensagem de Sucesso
+###1.5.1 Mensagem de Sucesso
 
-Mensagem informando que a intenção foi realizada com sucesso.
+Mensagem informando que a intenção foi realizada com sucesso
 
-###4.5.2 Usufruto do Sistema
-
-Após executado este caso de uso, o ator poderá usufruir das suas permissões no sistema.
-
-##4.6. Observações
+##1.6. Observações
 
 O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
 
