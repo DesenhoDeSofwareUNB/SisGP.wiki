@@ -10,13 +10,13 @@ Este caso de uso permite ao dono manter projetos dentro da aplicação, sendo as
 ##1.2. Fluxo de Eventos
 ###1.2.1 Fluxo Básico
 
-1 - O administrador seleciona a opção de criar projeto; 
+1 - O usuário seleciona a opção de criar projeto; 
 
-2 - O administrador preenche os campos necessários para o cadastro; 
+2 - O sistema retorna o formulário de criação de acordo com a [RNX](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Negócio)
 
-3 - O administrador submete o projeto;
+3 - O usuário preenche os campos necessários para o cadastro de acordo com a [RN10](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Negócio)
 
-4 - O sistema exibe uma mensagem de confirmação;
+4 - O usuário submete o projeto;
 
 5 - O caso de uso é encerrado.
 
@@ -24,34 +24,26 @@ Este caso de uso permite ao dono manter projetos dentro da aplicação, sendo as
 
 ####1.2.2.1 Editar Projeto
 
-1 - O administrador seleciona um projeto e escolhe a opção editar projeto.
-
-2 - Estende o caso de uso ‘Visualizar Projeto’;
+1 - O dono seleciona um projeto e escolhe a opção editar projeto.
 
 3 - O sistema exibe as opções de edição que o projeto possui;
 
-4 - O administrador seleciona a opção de "Adicionar Projeto";
+4 - O dono preenche todas as informações necessárias e submete o formulário seguindo a [RN10](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Negócio);
 
-5 - O sistema apresenta um formulário com informações a serem preenchidas para adição de um novo projeto;
-
-6 - O administrador preenche todas as informações necessárias e submete o formulário;
-
-7 - O sistema informa que a edição foi realizada com sucesso;
-
-8 - O caso de uso é encerrado. 
+5 - O caso de uso é encerrado. 
 
 ####1.2.2.2 Deletar Projeto
 
-1 - No passo 5 do Fluxo Alterntivo 1, o administrador seleciona a opção de deleção de projeto;
+1 - O dono pede para visualizar os projetos existentes.
 
-2 - O sistema exibe os projeto que podem ser excluídos;
+2 - O sistema exibe os projeto que podem ser excluídos
 
-3 - O administrador informa o projeto que deseja excluir;
+3 - O dono informa o projeto que deseja excluir seguindo a [RN06](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Negócio)
 
 4 - O sistema exibe uma mensagem perguntando se o usuário têm certeza do que esta fazendo com opções de 
 confirmar ou negar;
 
-5 - O administrador confirma a exclusão do projeto;
+5 - O dono confirma a exclusão do projeto;
 
 6 - O caso de uso é encerrado.
 
@@ -59,7 +51,7 @@ confirmar ou negar;
 
 ###1.3.1 Mensagem de Erro
 
-1 - Se algum campo não for preenchido de acordo com as regras de negócio, no passo 3 do Fluxo Básico, caso haja algum erro na autenticação relacionado aos dados informados;
+1 - Se algum campo não for preenchido de acordo com , no passo 3 do Fluxo Básico, caso haja algum erro na autenticação relacionado aos dados informados;
 		
 2 -O sistema informa o erro ao ator. 
 
@@ -67,13 +59,7 @@ confirmar ou negar;
 
 ##1.4. Condições Prévias
 
-###1.4.1 Estar Logado
-
-É necessário que o ator esteja logado.
-
-###1.4.2 Ser Usuário do Projeto
-
-É necessário que o ator seja um usuário escolhido pelo Admnistrador.
+Não há.
  
 ##1.5. Condições Posteriores
 
@@ -246,13 +232,13 @@ Uma atividade precisa existir para ser editada.
 
 Mensagem informando que a intenção foi realizada com sucesso.
 
-#5. Manter Portfólio
+#6. Manter Portfólio
 
-##5.1 Breve Descrição
+##6.1 Breve Descrição
 
 Este caso tem como objetivo criar portfólios a partir de projetos criados.
-##5.2. Fluxo de Eventos
-###5.2.1 Fluxo Básico
+##6.2. Fluxo de Eventos
+###6.2.1 Fluxo Básico
 
 1 - O Administrador seleciona a opção "Criar Portfólios" 
 
@@ -268,9 +254,9 @@ Este caso tem como objetivo criar portfólios a partir de projetos criados.
 
 7 - O caso de uso é encerrado
 
-###5.2.2 Fluxos Alternativos
+###6.2.2 Fluxos Alternativos
 
-###5.2.2.1 Editar Portfólios
+###6.2.2.1 Editar Portfólios
 
 1 - O administrador seleciona o potfólio desejado.
 
@@ -284,7 +270,7 @@ Este caso tem como objetivo criar portfólios a partir de projetos criados.
 
 6 - O caso de uso é encerrado. 
 
-####5.2.2.2 Deletar Portfólios
+####6.2.2.2 Deletar Portfólios
 
 1. O ator seleciona o portfólio desejado.
 
@@ -299,9 +285,9 @@ confirmar ou negar;
 
 6 - O caso de uso é encerrado.
 
-##5.3. Fluxos de Exceção
+##6.3. Fluxos de Exceção
 
-###5.3.1 Cancelamento de Deleção
+###6.3.1 Cancelamento de Deleção
 
 1 - No passo 4 do fluxo alternativo "Deletar Portfólio", o administrador cancela a deleção do portfólio.
 		
@@ -309,34 +295,34 @@ confirmar ou negar;
 
 3- O fluxo retorna ao passo 2 do fluxo alternativo "Deletar Portfólio".
 
-##5.4. Condições Prévias
+##6.4. Condições Prévias
 
-###5.4.1 Haver Projetos Previamente Cadastrados
+###6.4.1 Haver Projetos Previamente Cadastrados
 
 Para a criação de um novo portfólio, é necessário que haja projetos previamente cadastrados.
  
-###5.4.2 É necessário ser administrador do projeto
+###6.4.2 É necessário ser administrador do projeto
 
 Para criar um portfólio de projetos, é necessário ser admnistrador dos projetos.
 
-##5.5. Condições Posteriores
+##6.5. Condições Posteriores
 
-###5.5.1 Mensagem de Sucesso
+###6.5.1 Mensagem de Sucesso
 
 Mensagem informando que a intenção foi realizada com sucesso.
 
-##5.6. Observações
+##6.6. Observações
 
 O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
 
-#6. Manter Feedback de Atividade
+#7. Manter Feedback de Atividade
 
-##6.1 Breve Descrição
+##7.1 Breve Descrição
 
 Este caso tem como objetivo criar feedbacks a partir de atividades criadas por outros usuários.
 
-##6.2. Fluxo de Eventos
-###6.2.1 Fluxo Básico
+##7.2. Fluxo de Eventos
+###7.2.1 Fluxo Básico
 
 1 - O Usuário seleciona o projeto desejado.
 
@@ -356,9 +342,9 @@ Este caso tem como objetivo criar feedbacks a partir de atividades criadas por o
  
 9 - O caso de uso é encerrado
 
-###6.2.2 Fluxos Alternativos
+###7.2.2 Fluxos Alternativos
 
-###6.2.2.1 Editar Feedbacks de atividades
+###7.2.2.1 Editar Feedbacks de atividades
 
 1 - A partir do passo 3 do fluxo básico, o usuário seleciona o feedback desejado.
 
@@ -372,7 +358,7 @@ Este caso tem como objetivo criar feedbacks a partir de atividades criadas por o
 
 6 - O caso de uso é encerrado. 
 
-####6.2.2.2 Deletar Feedbacks
+####7.2.2.2 Deletar Feedbacks
 
 1 - A partir do passo 3 do fluxo básico, o usuário seleciona o feedback desejado.
 
@@ -387,9 +373,9 @@ confirmar ou negar;
 
 6 - O caso de uso é encerrado.
 
-##6.3. Fluxos de Exceção
+##7.3. Fluxos de Exceção
 
-###6.3.1 Cancelamento de Deleção
+###7.3.1 Cancelamento de Deleção
 
 1 - No passo 4 do fluxo alternativo "Deletar Portfólio", o administrador cancela a deleção do feedback.
 		
@@ -397,34 +383,34 @@ confirmar ou negar;
 
 3- O fluxo retorna ao passo 2 do fluxo alternativo "Deletar Feedback".
 
-##6.4. Condições Prévias
+##7.4. Condições Prévias
 
-###6.4.1 Alterações de feedbacks só podem ser feitas por seus autores.
+###7.4.1 Alterações de feedbacks só podem ser feitas por seus autores.
 
 Para a edição de um feedback, é necessário ser o autor do mesmo.
  
-###6.4.2 Deleções de feedbacks só podem ser feitas por seus autores. 
+###7.4.2 Deleções de feedbacks só podem ser feitas por seus autores. 
 
 Para ser possível deletar um feedback, é necessário ser o autor do mesmo
 
-##6.5. Condições Posteriores
+##7.5. Condições Posteriores
 
-###6.5.1 Mensagem de Sucesso
+###7.5.1 Mensagem de Sucesso
 
 Mensagem informando que a intenção foi realizada com sucesso.
 
-##6.6. Observações
+##7.6. Observações
 
 O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
 
-#9. Gerar Cronograma Pessoal
+#8. Gerar Cronograma Pessoal
 
-##9.1 Breve Descrição
+##8.1 Breve Descrição
 
 Este caso de uso permite usuário do sistema gerar um cronograma com todas as atividades relacionadas a ele.
 
-##9.2. Fluxo de Eventos
-###9.2.1 Fluxo Básico
+##8.2. Fluxo de Eventos
+###8.2.1 Fluxo Básico
 
 1 - O usuário inicia o processo de gerar cronograma pessoal selecionando a devida opção.
 
@@ -436,27 +422,27 @@ Este caso de uso permite usuário do sistema gerar um cronograma com todas as at
 
 5 - O caso de uso é encerrado
 
-###9.2.2 Fluxos Alternativos
+###8.2.2 Fluxos Alternativos
 
 Não há.
 
-##9.3. Fluxos de Exceção
+##8.3. Fluxos de Exceção
 
 Não há.
 
-##9.4. Condições Prévias
+##8.4. Condições Prévias
 
-###9.4.1 Atividades designadas
+###8.4.1 Atividades designadas
 
 O usuário precisa possuir atividades designadas a ele.
 
-#10. Gerar Cronograma de Processo
+#9. Gerar Cronograma de Processo
 
-##10.1 Breve Descrição
+##9.1 Breve Descrição
 
 Este caso de uso permite ao usuário visualizar um cronograma completo de um determinado processo.
-##10.2. Fluxo de Eventos
-###10.2.1 Fluxo Básico
+##9.2. Fluxo de Eventos
+###9.2.1 Fluxo Básico
 
 1 - O usuário inicia o processo de gerar cronograma de processo, selecionando um processo existente.
 
@@ -470,20 +456,27 @@ Este caso de uso permite ao usuário visualizar um cronograma completo de um det
 
 5 - O caso de uso é encerrado
 
-###10.2.2 Fluxos Alternativos
+###9.2.2 Fluxos Alternativos
 
 Não há.
 
-##10.3. Fluxos de Exceção
+##9.3. Fluxos de Exceção
 
 Não há.
 
-##10.4. Condições Prévias
+##9.4. Condições Prévias
 
-###10.4.1 Existencia de processo
+###9.4.1 Existencia de processo
 
 É necessário que pelo menos um processo exista para que o usuário possa seleciona-lo.
 
-##10.5. Condições Posteriores
+##9.5. Condições Posteriores
 
-##10.6. Observações
+Não há.
+
+##9.6. Observações
+
+Não há.
+
+
+
