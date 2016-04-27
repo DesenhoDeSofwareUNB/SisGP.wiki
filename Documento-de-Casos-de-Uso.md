@@ -204,7 +204,7 @@ Este caso de uso permite ao dono ou um usuário designado para a atividade a edi
 
 3 - O sistema retorna as opções de edição.
 
-4 - O usuário edita as informações da atividade de acordo com a [RN4](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Negócio) e a [RN5](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Negócio)
+4 - O usuário edita as informações da atividade de acordo com a [RN4](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Negócio), a [RN5](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Negócio) e a [RN13](https://github.com/joao-henrique/SisGP/wiki/Regras-de-Negócio)
 
 5 - O sistema pergunta se o usuário tem certeza da edição.
 
@@ -225,6 +225,47 @@ Não há.
 ###4.4.1 Existencia de atividade
 
 Uma atividade precisa existir para ser editada.
+
+##4.5. Condições Posteriores
+
+###4.5.1 Mensagem de Sucesso
+
+Mensagem informando que a intenção foi realizada com sucesso.
+
+#5. Excluir atividade
+
+##5.1 Breve Descrição
+
+Este caso de uso permite ao dono excluir uma atividade de um processo.
+
+##4.2. Fluxo de Eventos
+###4.2.1 Fluxo Básico
+
+1 - O dono seleciona o processo ao qual deseja excluir uma atividade.
+
+2 - O sistema retomar o processo com todas as atividades pertencentes ao mesmo.
+
+3 - O dono seleciona a atividade ao qual deseja excluir.
+
+4 - O sistema pergunta se ele tem certeza de que deseja excluir a atividade
+
+5 - O dono confirma a deleção
+
+6 - O caso de uso é encerrado
+
+###5.2.2 Fluxos Alternativos
+
+Não há.
+
+##5.3. Fluxos de Exceção
+
+Não há.
+
+##5.4. Condições Prévias
+
+###5.4.1 Existencia de atividade
+
+Uma atividade precisa existir e ser visualizada para ser excluída.
 
 ##4.5. Condições Posteriores
 
@@ -324,13 +365,13 @@ Este caso tem como objetivo criar feedbacks a partir de atividades criadas por o
 ##7.2. Fluxo de Eventos
 ###7.2.1 Fluxo Básico
 
-1 - O Usuário seleciona o projeto desejado.
+1 - O Usuário seleciona o processo desejado.
 
-2 - O Sistema mostra o processo referente ao projeto.
+2 - O Sistema mostra o processo referente a seleção do usuário.
 
 3 - O Usuário seleciona a atividade desejada.
 
-4 - O Sistema mostra uma tela com campo de digitação para o feedback. 
+4 - O caso de uso 10. Visualizar atividade é extendido. 
 
 5 - O usuário digita o feedback e clica em "enviar". 
 
@@ -346,7 +387,7 @@ Este caso tem como objetivo criar feedbacks a partir de atividades criadas por o
 
 ###7.2.2.1 Editar Feedback
 
-1 - A partir do passo 3 do fluxo básico, o usuário seleciona o feedback desejado.
+1 - A partir do passo 4 do fluxo básico, o usuário seleciona o feedback desejado.
 
 2 - O sistema exibe as opções de edição que o feedback possui;
 
@@ -360,7 +401,7 @@ Este caso tem como objetivo criar feedbacks a partir de atividades criadas por o
 
 ####7.2.2.2 Deletar Feedback
 
-1 - A partir do passo 3 do fluxo básico, o usuário seleciona o feedback desejado.
+1 - A partir do passo 4 do fluxo básico, o usuário seleciona o feedback desejado.
 
 2 - O sistema exibe as opções de edição que o portfólio possui;
 
@@ -524,4 +565,3 @@ Não há.
 ###10.7.1 Realizar feedback
 
 O caso de uso 7. Manter Feedback é um extensão do caso de uso.
-
