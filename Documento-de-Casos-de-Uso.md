@@ -589,89 +589,58 @@ Mensagem informando que a intenção foi realizada com sucesso.
 O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
 
 
-#9. Designar Atividades a Usuários
+#9. Gerar Cronograma Pessoal
 
 ##9.1 Breve Descrição
 
-Este caso de uso permite ao administrador designar atividades à usuários específicos.
+Este caso de uso permite usuário do sistema gerar um cronograma com todas as atividades relacionadas a ele.
 
 ##9.2. Fluxo de Eventos
 ###9.2.1 Fluxo Básico
 
-1 - O administrador seleciona o projeto desejado; 
+1 - O usuário inicia o processo de gerar cronograma pessoal selecionando a devida opção.
 
-2 - O administrador a atividade do processo para qual deseja desginar algum usuário; 
+2 - O sistema analisa as atividades relacionadas ao usuário;
 
-3 - O administrador seleciona a opção "Adicionar Usuário";
+3 - O sistema retorna um cronograma completo com todas as atividades relacionadas ao usuário, com suas respectivas datas de início e data de fim.
 
-4 - O sistema exibe a tela com os usuários pertencentes ao projeto;
+4 - O usuário tem controle de todas as atividades que precisam ser feitas.
 
-5 - O Administrador seleciona os usuários que deseja.
-
-6 - O Administrador seleciona a opção "Concluir".
-
-7 - O sistema processa as informações.
-
-8 - O sistema retorna uma mensagem de sucesso.
-
-9 - O sistema retorna à tela do processo.
-
-10 - O caso de uso é encerrado. 
+5 - O caso de uso é encerrado
 
 ###9.2.2 Fluxos Alternativos
 
-####9.2.2.1 Deletar Usuário Designado 
-
-1 - A partir do passo 1 do Fluxo Básico, o Administrador seleciona a opção "Retirar Usuário";
-
-2 - O sistema mostra a tela de usuários desginados para a atividade selecionada;
-
-3 - O Administrador seleciona os usuários que deseja deletar;
-
-4 - O administrador seleciona a opção de "Concluir";
-
-5 - O sistema exibe uma mensagem perguntando se o usuário têm certeza do que esta fazendo com opções de 
-confirmar ou negar;
-
-6 -  O administrador confirma a exclusão do projeto;
-
-7 - O caso de uso é encerrado.
+Não há.
 
 ##9.3. Fluxos de Exceção
 
-Não há
+Não há.
 
 ##9.4. Condições Prévias
 
-###9.4.1 Ser Administrador
+###9.4.1 Atividades designadas
 
-É necessário que o ator seja administrador do projeto parar designar usuários para as atividades.
+O usuário precisa possuir atividades designadas a ele.
 
-###9.4.2 Ser Usuário do Projeto
-
-É necessário que o ator seja um usuário pertencente ao projeto para ser designado a uma atividade.
- 
-##9.5. Condições Posteriores
-
-###9.5.1 Mensagem de Sucesso
-
-Mensagem informando que a intenção foi realizada com sucesso
-
-#10. Marcar Usuários Em Feedbacks
+#10. Gerar Cronograma de Processo
 
 ##10.1 Breve Descrição
 
-Este caso de uso permite ao usuário marcar qualquer usuário pertencente ao projeto em feedbacks.
+Este caso de uso permite ao usuário visualizar um cronograma completo de um determinado processo.
 ##10.2. Fluxo de Eventos
 ###10.2.1 Fluxo Básico
 
-1 - A partir do passo 4 do fluxo básico do caso de uso "Manter feedback  de atividade", o usuário marca outro usuário ao digitar seu nome de login;
+1 - O usuário inicia o processo de gerar cronograma de processo, selecionando um processo existente.
 
-2 - O Usuário seleciona a opção "Enviar";
+2 - O usuário seleciona a opção de gerar cronograma do processo em questão.
 
-3 - O Sistema processa as informações;
+3 - O sistema analisa as atividades relacionadas ao processo;
 
-4 - O sistema envia uma notificação ao usuário que foi marcado no feedback;
+3 - O sistema retorna um cronograma completo com todas as atividades relacionadas ao processo, com suas respectivas datas de início, data de fim e responsáveis.
+
+4 - O usuário tem controle de todas as atividades que precisam ser feitas naquele determinado processo.
+
+5 - O caso de uso é encerrado
 
 ###10.2.2 Fluxos Alternativos
 
@@ -683,23 +652,13 @@ Não há.
 
 ##10.4. Condições Prévias
 
-###10.4.1 Estar Logado
+###10.4.1 Existencia de processo
 
-É necessário que o ator esteja logado.
+É necessário que pelo menos um processo exista para que o usuário possa seleciona-lo.
 
-###10.4.2 Ser Usuário do Projeto
-
-É necessário que o usuário a marcar e a ser marcado sejam usuários escolhido pelo Admnistrador. 
 ##10.5. Condições Posteriores
 
-###10.5.1 Mensagem de Sucesso
-
-Mensagem informando que a intenção foi realizada com sucesso
-
 ##10.6. Observações
-
-O usuário pode cancelar sua ação a qualquer momento finalizando o caso de uso.
-
 
 #11. Fazer Upload de Arquivos
 
