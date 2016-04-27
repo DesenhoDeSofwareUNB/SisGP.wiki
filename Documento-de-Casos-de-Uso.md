@@ -267,9 +267,9 @@ Não há.
 
 Uma atividade precisa existir e ser visualizada para ser excluída.
 
-##4.5. Condições Posteriores
+##5.5. Condições Posteriores
 
-###4.5.1 Mensagem de Sucesso
+###5.5.1 Mensagem de Sucesso
 
 Mensagem informando que a intenção foi realizada com sucesso.
 
@@ -565,3 +565,5 @@ Não há.
 ###10.7.1 Realizar feedback
 
 O caso de uso 7. Manter Feedback é um extensão do caso de uso.
+
+** Para a realização de todos os casos de uso o usuário precisa estar logado no sistema
