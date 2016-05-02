@@ -59,5 +59,5 @@ O SisGP é uma aplicações web, portanto necessita estar posicionado em um serv
 
 ###7. Visão de Implementação(Diagrama de Classe)
 
-![](https://github.com/joao-henrique/SisGP/blob/master/ImagensProjeto/Diagrama%20de%20Classe.png)
+![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Diagrama%20de%20Classe.png)
 
