@@ -1,4 +1,12 @@
-# 1.Introdução
+Histórico de Revisão
+
+| Data       | Versão | Modificação | Autor  |
+|------------|--------|-------------|--------|
+| 21/04/2016 | 1.0    | Criação     | Rafael |
+| 24/04/2016 | 1.1    | Refinamento | Anna   |
+
+
+ #1.Introdução
 
 ##### 1.1 Finalidade
 Esta especificação tem por finalidade introduzir os requisitos não funcionais do Sistema de Gerenciamento de Projetos.         
