@@ -6,7 +6,7 @@ Histórico de Revisão
 | 24/04/2016 | 1.1    | Refinamento | Anna   |
 
 
- #1.Introdução
+# 1.Introdução
 
 ##### 1.1 Finalidade
 Esta especificação tem por finalidade introduzir os requisitos não funcionais do Sistema de Gerenciamento de Projetos.         
