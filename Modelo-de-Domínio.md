@@ -1,3 +1,10 @@
+Histórico de Revisão
+
+| Data       | Versão | Modificação | Autor  |
+|------------|--------|-------------|--------|
+| 21/04/2016 | 1.0    | Criação     | João   |
+| 24/04/2016 | 1.1    | Refinamento | Anna   |
+
 #Modelo de Domínio
 ![Modelo de Domínio](https://github.com/joao-henrique/SisGP/blob/master/ImagensProjeto/Modelo%20de%20Dominio%20v02.png)
 ##1 - Introdução
