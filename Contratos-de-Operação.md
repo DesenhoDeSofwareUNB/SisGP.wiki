@@ -266,3 +266,47 @@ Histórico de Revisão
 * O novo dono poderá designar novos donos para a instância de portfólio. 
 * O novo dono poderá designar novos donos para os projetos e processos pertencentes à instância de portfólio.
 * O novo dono poderá designar novos usuários responsáveis pelas atividades dentro da instância de portfólio.
+
+###**Operação:** gerarCronogramaDeProcesso(processo)
+
+**Referências cruzadas:** Caso de Uso: Gerar Cronograma de Processo
+
+**Pré-condições:** 
+* Estar logado.
+* Haver uma instância de processo previamente criada.
+* Ser dono de uma instância de processo.
+* Haver datas de início e fim estipuladas no processo.
+
+**Pós-condições:**
+* Uma instância de cronograma de processo foi criada.
+* Somente os donos do processo terão acesso ao cronograma de processo.
+* O cronograma de processo será automaticamente atualizado a cada edição do processo.
+
+###**Operação:** gerarCronogramaPessoal(portfólio, projeto, processo, atividades)
+
+**Referências cruzadas:** Caso de Uso: Gerar Cronograma Pessoal
+
+**Pré-condições:** 
+* Estar logado.
+* Existir um portfólio, projeto, processo ou atividade previamente criados.
+* Ser dono do portfólio em questão, caso queira as datas no cronograma.
+* Ser dono do processo em questão, caso queira as datas no cronograma.
+* Ser usuário responsável pela atividade em questão, caso queira as datas no cronograma.
+
+**Pós-condições:**
+* Uma instância de cronograma pessoal foi gerada.
+* O dono de uma instância de portfólio possuirá em seu cronograma as datas do portfólio em questão, bem como dos projetos, processos e atividades à ele pertencentes.
+* O dono de uma instância de projeto possuirá em seu cronograma as datas do projeto em questão, bem como dos processos e atividades à ele pertencentes.
+* O dono de uma instância de processo possuirá em seu cronograma as datas do proceso em questão, bem como das atividades à ele pertencentes.
+* o usuário responsável por uma instância de atividade possuirá em seu cronograma somente as datas da atividade em questão.
+
+###**Operação:** gerarFeedback(atividade)
+
+**Referências cruzadas:** Caso de Uso: Manter Feedback.
+
+**Pré-condições:** 
+* Estar logado.
+
+**Pós-condições:**
+* Uma instância de feedback foi criadas.
+* O usuário responsável por uma  instância de atividade poderá visualizar o feedback da atividade em questão.
