@@ -306,7 +306,8 @@ Histórico de Revisão
 
 **Pré-condições:** 
 * Estar logado.
+* Estar vinculado à um processo.
 
 **Pós-condições:**
-* Uma instância de feedback foi criadas.
-* O usuário responsável por uma  instância de atividade poderá visualizar o feedback da atividade em questão.
+* Uma instância de feedback foi criada.
+* O usuário ques estiver vinculado à uma instância de processo poderá visualizar os feedbacks das atividades à ele pertencentes.
