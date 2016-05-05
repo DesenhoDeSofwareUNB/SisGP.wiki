@@ -6,8 +6,10 @@ Histórico de Revisão
 | 04/05/2016 | 1.1    | Refinamento | Anna   |
 
 #Contratos de Operações
-![](https://github.com/joao-henrique/SisGP/blob/master/ImagensProjeto/Contrato%20de%20Opera%C3%A7%C3%A3o%20.png)
+![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Diagramas%20de%20Sequencia/dono3.png)
 
+
+![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Diagramas%20de%20Sequencia/usuario1.png)
 
 ##Descrição 
 
