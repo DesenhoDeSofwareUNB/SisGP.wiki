@@ -16,7 +16,7 @@ O grupo identificou os seguintes padrões GRASP no domínio do projeto:<br><br>
 ####No diagrama de colaboração
 ![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/criador_diagrama_de_colaboracao.png)
 ####No código 
-https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/criador_no_codigo.png
+![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/criador_no_codigo.png)
 
 ### Polimorfismo
 ####No diagrama de Classe
