@@ -1,7 +1,7 @@
 ### Criador
 
 #No diagrama de colaboração
-[https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/criador_diagrama_de_colaboracao.png]
+![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/criador_diagrama_de_colaboracao.png)
 
 ### Especialista
 
