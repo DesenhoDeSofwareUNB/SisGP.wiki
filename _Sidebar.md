@@ -15,4 +15,5 @@
 ###Documentos de Projeto
 * [Documento de Arquitetura](https://github.com/DesenhoDeSofwareUNB/SisGP/wiki/Documento-de-Arquitetura)
 * [Diagrama de Atividade](https://github.com/DesenhoDeSofwareUNB/SisGP/wiki/Diagramas-de-Atividade)
+* [Diagrama de Classe](https://github.com/DesenhoDeSofwareUNB/SisGP/wiki/Diagrama-de-Classe)
 * [Diagrama de Sequência](https://github.com/DesenhoDeSofwareUNB/SisGP/wiki/Diagrama-de-Sequ%C3%AAncia)
