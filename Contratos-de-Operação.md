@@ -9,18 +9,6 @@ Histórico de Revisão
 
 ##Descrição 
 
-###**Operação:** cadastrarUsuário(nome,email,senha)
-
-**Referências cruzadas:** Caso de Uso: Manter Usuário
-
-**Pré-condições:** 
-
-**Pós-condições:**
-* Uma instância de Usuário foi criado.
-* Uma instância de usuário poderá criar novos projetos, processos e portfólios.
-* Uma instância de usuário poderá ser vinculado como dono à um projeto, processo ou portfólio.
-* Uma instância de usuário poderá ser vinculado como responsavel à uma atividade.
-
 ###**Operação:** criarAtividade(nome,descricao,projeto,dataInicio,dataFim,responsaveis)
 
 **Referências cruzadas:** Caso de Uso: Criar Atividade
@@ -88,7 +76,7 @@ Histórico de Revisão
 * Ser responsável pela atividade em questão.
 
 **Pós-condições:** 
-* Uma instância de atividade foi finalizada.
+* Uma mudança no atributo status da atividade foi alterada.
 * As datas da atividade em questão foram retiradas do cronograma.
 
 ###**Operação:** criarProcesso(nome,descricao,dataInicio,dataFIm)
