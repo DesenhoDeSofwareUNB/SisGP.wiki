@@ -1,7 +1,9 @@
 #Diagramas de Sequência do Sistema
+## Dono
+![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Diagramas%20de%20Sequencia/dono3.png)
 
----bota aqui anna
-
+## Usuário
+![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Diagramas%20de%20Sequencia/usuario1.png)
 
 #Diagramas de Sequência
 
