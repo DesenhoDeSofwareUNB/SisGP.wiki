@@ -15,8 +15,4 @@ Histórico de Revisão
 #Diagramas de Sequência
 
 ###Criar Atividade
-![](https://github.com/joao-henrique/SisGP/blob/master/ImagensProjeto/Diagramas%20de%20Sequencia/Criar%20Atividade.jpg)
-
-
-###Criar Projeto
-![](https://github.com/joao-henrique/SisGP/blob/master/ImagensProjeto/Diagramas%20de%20Sequencia/Criar%20Projeto.jpg)
+![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Diagrama_de_Sequencia_Criar_Atividade.png)
