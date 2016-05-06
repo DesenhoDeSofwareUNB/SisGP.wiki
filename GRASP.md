@@ -10,7 +10,7 @@ O grupo identificou os seguintes padrões GRASP no domínio do projeto:<br><br>
 
 ### Criador
 ####No diagrama de classe
-
+![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/criador_no_diagrama_de_classe.png)
 ####No diagrama de sequencia
 ![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/criador_diagrama_de_sequencia.png)
 ####No diagrama de colaboração
@@ -31,4 +31,8 @@ A classe abstrata Organização atribui um conjunto de responsabilidades para as
 ![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/invencao_pura_no_diagrama_de_classe.png)
 ####No código
 ![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/polimofirsmo_no_codigo_2.png)
+
 ### Variações Protegidas
+Se caso houver uma variação nos em Portfólio, Projeto ou Processo, ou até mesmo a inclusão de uma nova classe do tipo organização, devido a uma necessidade do cliente, isso não terá impacto sobre outros elementos graças a classe Organização.
+####No código
+![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/polimofirsmo_no_codigo_2.png)
