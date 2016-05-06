@@ -10,6 +10,7 @@ O grupo identificou os seguintes padrões GRASP no domínio do projeto:<br><br>
 
 ### Criador
 ####No diagrama de classe
+
 ####No diagrama de sequencia
 ![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/criador_diagrama_de_sequencia.png)
 ####No diagrama de colaboração
@@ -17,18 +18,17 @@ O grupo identificou os seguintes padrões GRASP no domínio do projeto:<br><br>
 ####No código 
 https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/criador_no_codigo.png
 
-### Especialista
-
-### Controladora
-
-### Alta Coesão
-
-### Baixo Acoplamento
-
 ### Polimorfismo
+####No diagrama de Classe
+![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/polimorfismo_no_diagrama_de_classe.png)
+####No código
+![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/polimofirsmo_no_codigo_2.png)
+![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/polimofirsmo_no_codigo_1.png)
 
 ### Invenção Pura
-
-### Indireção
-
+A classe abstrata Organização atribui um conjunto de responsabilidades para as classes que herdam ela, possibilitando a alta coesão, baixo acoplamento e o reuso.
+####No diagrama de classe
+![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/invencao_pura_no_diagrama_de_classe.png)
+####No código
+![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/polimofirsmo_no_codigo_2.png)
 ### Variações Protegidas
