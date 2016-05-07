@@ -35,4 +35,6 @@ A classe abstrata Organização atribui um conjunto de responsabilidades para as
 ### Variações Protegidas
 Se caso houver uma variação nos em Portfólio, Projeto ou Processo, ou até mesmo a inclusão de uma nova classe do tipo organização, devido a uma necessidade do cliente, isso não terá impacto sobre outros elementos graças a classe Organização.
 ####No código
-![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/polimofirsmo_no_codigo_2.png)
+![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/polimofirsmo_no_codigo_2.png)<br><br>
+
+** A modelagem não está 100% de acordo com a implementação por motivos de recursos na tecnologia, mas será atualizada na próxima iteração.
