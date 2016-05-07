@@ -1,4 +1,4 @@
-Dentre os 4 tipos de visibilidade conhecidos, o grupo encontrou 2 dentro do projeto desenvolvido até o momento, os mesmos estão destacados em negrito e representados pelo seguinte diagrama de colaboração:<br><br>
+Dentre os 4 tipos de visibilidade conhecidos, o grupo encontrou 2 dentro do projeto desenvolvido até o momento. Os mesmos estão destacados em negrito e representados pelo seguinte diagrama de colaboração:<br><br>
 
 .**Visibilidade de atributo**<br>
 .**Visibilidade local**<br>
