@@ -23,7 +23,7 @@ O grupo identificou os seguintes padrões GRASP no domínio do projeto:<br><br>
 ![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/polimorfismo_no_diagrama_de_classe.png)
 ####No código
 ![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/polimofirsmo_no_codigo_2.png)
-![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/polimofirsmo_no_codigo_1.png)
+![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/polimorfismo_no_codigo_1.png)
 
 ### Invenção Pura
 A classe abstrata Organização atribui um conjunto de responsabilidades para as classes que herdam ela, possibilitando a alta coesão, baixo acoplamento e o reuso.
@@ -33,7 +33,7 @@ A classe abstrata Organização atribui um conjunto de responsabilidades para as
 ![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/polimofirsmo_no_codigo_2.png)
 
 ### Variações Protegidas
-Se caso houver uma variação nos em Portfólio, Projeto ou Processo, ou até mesmo a inclusão de uma nova classe do tipo organização, devido a uma necessidade do cliente, isso não terá impacto sobre outros elementos graças a classe Organização.
+Se caso houver uma variação em Portfólio, Projeto ou Processo, ou até mesmo a inclusão de uma nova classe do tipo organização, devido a uma necessidade do cliente, isso não terá impacto sobre outros elementos graças a classe Organização.
 ####No código
 ![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Padroes/polimofirsmo_no_codigo_2.png)<br><br>
 
