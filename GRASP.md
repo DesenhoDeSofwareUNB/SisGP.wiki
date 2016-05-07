@@ -1,6 +1,6 @@
 Além dos padrões que se encontram no MVC utilizado aplicado no Rails: <br><br>
 Controladora - Que seria o "C" do MVC(Model, View, Controller).<br>
-Alta Coesão - Onde no modelo, cada classe exerce o seu papel específico.<br>
+Alta Coesão - Onde na arquitetura MVC, cada classe exerce o seu papel específico.<br>
 Baixo Acoplamento - facilitando a troca de mecanismos de interface e acesso a dados. <br>
 Invenção Pura - A classe ActiveRecord padrão do rails que faz o mapeamento para o banco. <br>
 Indireção - Onde as classes de controle são um mediador entre as modelos e as views.<br><br>
