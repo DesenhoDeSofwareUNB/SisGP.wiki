@@ -5,7 +5,8 @@ Histórico de Revisão
 | 23/03/2016 | 1.0    | Criação     | Anna   |
 | 23/04/2016 | 1.1    | Refinamento com o novo modelo de caso de uso com suas novas respectivas descrições | Marco  |
 
-![](https://github.com/joao-henrique/SisGP/blob/master/ImagensProjeto/Caso%20de%20Uso.png)
+![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Caso%20de%20Uso.png)
+
 
 
 #1. Manter Projeto
