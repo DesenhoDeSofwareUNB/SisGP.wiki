@@ -32,5 +32,6 @@ Padrões GoF aplicados no projeto:
 ### Diagrama de Classe
 
 ### Diagrama de Sequência
+![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Diagramas%20de%20Sequencia/tm.png)
 
 ### Código
