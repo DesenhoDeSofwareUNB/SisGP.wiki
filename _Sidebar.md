@@ -21,3 +21,4 @@
 ###Padrões
 * [GRASP](https://github.com/DesenhoDeSofwareUNB/SisGP/wiki/GRASP)
 * [Visibilidade](https://github.com/DesenhoDeSofwareUNB/SisGP/wiki/Visibilidade-Entre-as-Classes)
+* [GoF](https://github.com/DesenhoDeSofwareUNB/SisGP/wiki/GoF)
