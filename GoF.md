@@ -9,8 +9,8 @@ Padrões GoF aplicados no projeto:
 ![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Diagramas%20de%20Sequencia/DSS-singleton-t3.png)
 
 ### Código
-![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/sengleton1.jpg)
 ![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/singleton2.jpg)
+![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/sengleton1.jpg)
 
 # Visitor
 
