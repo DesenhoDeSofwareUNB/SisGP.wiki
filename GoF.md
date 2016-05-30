@@ -12,7 +12,7 @@ Padrões GoF aplicados no projeto:
 ## Diagrama de Classe
 
 ## Diagrama de Sequência
-![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Diagramas%20de%20Sequencia/DSS-visitor-t3.png)
+![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Diagramas%20de%20Sequencia/DSS_visitor-t3-2.png)
 
 # Factory Method
 
