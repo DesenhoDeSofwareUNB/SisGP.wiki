@@ -31,8 +31,8 @@ Padrões GoF aplicados no projeto:
 ![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Diagramas%20de%20Sequencia/DSS-Fmethod-t3.png)
 
 ### Código
-![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/FactoryMethod1.jpg)
 ![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/FactoryMethod2.jpg)
+![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/FactoryMethod1.jpg)
 
 # Template Method
 
