@@ -2,35 +2,35 @@ Padrões GoF aplicados no projeto:
 
 # Singleton
 
-## Diagrama de Classe
+### Diagrama de Classe
 
-## Diagrama de Sequência
+### Diagrama de Sequência
 ![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Diagramas%20de%20Sequencia/DSS-singleton-t3.png)
 
-## Código
+### Código
 
 # Visitor
 
-## Diagrama de Classe
+### Diagrama de Classe
 
-## Diagrama de Sequência
+### Diagrama de Sequência
 ![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Diagramas%20de%20Sequencia/DSS_visitor-t3-2.png)
 
-## Código
+### Código
 
 # Factory Method
 
-## Diagrama de Classe
+### Diagrama de Classe
 
-## Diagrama de Sequência
+### Diagrama de Sequência
 ![](https://github.com/DesenhoDeSofwareUNB/SisGP/blob/master/ImagensProjeto/Diagramas%20de%20Sequencia/DSS-Fmethod-t3.png)
 
-## Código
+### Código
 
 # Template Method
 
-## Diagrama de Classe
+### Diagrama de Classe
 
-## Diagrama de Sequência
+### Diagrama de Sequência
 
-## Código
+### Código
