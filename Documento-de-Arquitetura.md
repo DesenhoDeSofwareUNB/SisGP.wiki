@@ -7,11 +7,72 @@ Histórico de Revisão
 | 23/06/2016 | 1.2    | Refinamento Final | Anna|
 
 
-### Descrição
+# Descrição
 O documento de arquitetura aborda o comportamento da arquitetura e como as decisões e regras de negócio impactam na arquitetura do sistema. Esse documento tem como finalidade trazer uma visão geral da arquitetura usada no sistema.
 
+#**1.Introdução
+##1.1. Finalidade
+Este documento tem o objetivo de descrever a arquitetura do sistema SisGP (Sistema Gerenciador de Projetos). Nele estão presentes informações estruturais da aplicação, necessárias ao bom entendimento da disposição organizacional do mesmo. Projetistas e desenvolvedores devem fazer uso deste documento para obter detalhes sobre a visão lógica do sistema, ou seja, seu esquema de pacotes, subsistema, organização em camadas e demais componentes.
 
-###**1. Representação da Arquitetura**
+#**2.Memórias Técnicas
+##Memória Técnica 1:Demanda do Software em criar várias instâncias de objetos.
+
+###Fator de Significância Arquitetural: 
+Uma preocupação do sistema está com o desempenho da aplicação em gerar várias instâncias, leva a crer que seria melhor algo que reduzisse esse código de criação.
+
+###Solução: 
+Sugere-se o uso de um padrão de projeto chamado Factory Method. Sendo esse padrão da categoria criacional, o qual encapsula a escolha da classe concreta a fazer a criação de tais instâncias.
+
+###Pendências: 
+Não se aplica
+
+###Alternativas:
+Outras soluções apoiadas em padrões de projeto GRASP e GoF poderiam ser aplicadas, como o Prototype, porém haveria um trabalho maior para modificar as instâncias e as tornar o objeto desejado.
+
+##Memória Técnica 2: Demanda do Software atualizar as organizações.
+
+###Fator de Significância Arquitetural: 
+Uma preocupação do sistema está com o desempenho da aplicação em atualizar os dados das organizações é relevante, e cada objeto da aplicação precisa ser atualizado corretamente.
+
+###Solução: 
+Sugere-se o uso de um padrão de projeto chamado Visitor. Sendo esse padrão da categoria comportamental, o qual permite atualizações específicas em tipos de objetos ou em coleções de objetos.
+
+###Pendências: 
+Há a necessidade de atualizar os dados em uma certa ordem.
+
+###Alternativas: 
+Não há alternativas que se encaixe no contexto.
+
+
+##Memória Técnica 3: Demanda do Software atualizar as organizações na ordem correta.
+
+###Fator de Significância Arquitetural: 
+Uma preocupação do sistema está com a atualização adequada das datas das organizações do software precisa ser aliviada.
+
+###Solução: 
+Sugere-se o uso de um padrão de projeto chamado Template Method. Sendo esse padrão da categoria comportamental, que permite seguir um padrão estabelecido de sequencia de ações requeridas pelo programador.
+
+###Pendências: 
+Não se aplica.
+
+###Alternativas: 
+Não há alternativas que se encaixe no contexto.
+
+##Memória Técnica 4: Demanda do Software em alterar a demonstração de usuário.
+
+###Fator de Significância Arquitetural: 
+Uma preocupação do sistema está com a demonstração do tipo de usuário que expôs sua opinião em determinada organização. 
+
+###Solução: 
+Sugere-se o uso de um padrão de projeto chamado Strategy. Sendo esse padrão da categoria comportamental, que permite alterar determinadas ações dependendo da estratégia requerida.
+
+###Pendências: 
+Não se aplica.
+
+###Alternativas: 
+Há como alternativa, mantendo as soluções desejáveis os padrões State e Adapter, porém ambos deixariam a desejar no quesito semântica.
+
+#**. Representação da Arquitetura**
 
 
 Para o desenvolvimento do SisGP foi considerado o padrão arquitetural MVC (Model - View - Controller), que faz a separação da camada de dados, das regras de negócio. Possibilitando uma maior reaproveitamento de código, garantindo facilidade de Manutenção, clareza na divisão de tarefas, e sobre o aspecto da manutenção tem um código mais limpo
