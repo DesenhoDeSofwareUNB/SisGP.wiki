@@ -13,7 +13,7 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 
 * **Implementação do caso de uso Criar Atividade:** O caso de uso Criar Atividade consiste no cadastro de uma nova atividade no sistema.
 
-* **Implementação do caso de uso Criar Atividade:** O caso de uso Excluir Atividade consiste na exclusão de uma  atividade no sistema.
+* **Implementação do caso de uso Excluir Atividade:** O caso de uso Excluir Atividade consiste na exclusão de uma  atividade no sistema.
 
 * **Implementação do caso de uso Editar Atividade:** O caso de uso Editar Atividade consiste na atualização de uma atividade existente no sistema.
 
@@ -31,10 +31,7 @@ Nessa seção estão descritos os recursos humanos a serem utilizados nessa iter
 
 **Anna Larissa** - Desenvolvedor, Gerente de Configuração, Gerente de projeto.
 
-## 4. Casos de Uso
-Os casos de uso a ser desenvolvido nessa iteração são:  Criar Atividade; Visualizar Atividade; Excluir Atividade; Editar Atividade.
-
-## 5. Critérios de Avaliação
+## 4. Critérios de Avaliação
 Para considerar a iteração completa, os seguintes critérios devem ser cumpridos:
 
 * Cumprir todas as atividades do cronograma
@@ -44,7 +41,7 @@ Para considerar a iteração completa, os seguintes critérios devem ser cumprid
 * Validação dos requisitos
 
 
-## 6. Planejamento da próxima iteração
+## 5. Planejamento da próxima iteração
 Para a próxima iteração, as atividades a serem realizadas são:
 
 * Refinar os documentos já desenvolvidos.
