@@ -4,6 +4,7 @@ Histórico de Revisão
 |------------|--------|-------------|--------|
 | 21/04/2016 | 1.0    | Criação     | João   |
 | 03/05/2016 | 1.1    | Refinamento | Anna   |
+| 010/06/2016 | 1.2    | Refinamento Com Padrões | Anna   |
 
 #Diagramas de Sequência do Sistema
 ## Dono
